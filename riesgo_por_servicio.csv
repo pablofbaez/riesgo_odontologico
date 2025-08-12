@@ -1,0 +1,2263 @@
+año,edad,Nombre Dependencia Jerárquica (SEREMI / Servicio de Salud),total_bajo_riesgo,total_alto_riesgo,total,proporcion_alto_riesgo
+2017,0,Servicio de Salud Aconcagua,560,55,615,0.09
+2017,0,Servicio de Salud Antofagasta,474,258,732,0.35
+2017,0,Servicio de Salud Araucanía Norte,286,75,361,0.21
+2017,0,Servicio de Salud Araucanía Sur,851,184,1035,0.18
+2017,0,Servicio de Salud Arauco,83,24,107,0.22
+2017,0,Servicio de Salud Arica y Parinacota,166,122,288,0.42
+2017,0,Servicio de Salud Atacama,491,38,529,0.07
+2017,0,Servicio de Salud Aysén,55,2,57,0.04
+2017,0,Servicio de Salud Biobío,484,99,583,0.17
+2017,0,Servicio de Salud Chiloé,214,173,387,0.45
+2017,0,Servicio de Salud Concepción,557,105,662,0.16
+2017,0,Servicio de Salud Coquimbo,938,106,1044,0.1
+2017,0,Servicio de Salud Del Libertador B.O'Higgins,1241,247,1488,0.17
+2017,0,Servicio de Salud Del Maule,1008,318,1326,0.24
+2017,0,Servicio de Salud Del Reloncaví,840,288,1128,0.26
+2017,0,Servicio de Salud Los Rios,186,38,224,0.17
+2017,0,Servicio de Salud Magallanes,196,21,217,0.1
+2017,0,Servicio de Salud Metropolitano Central,1187,456,1643,0.28
+2017,0,Servicio de Salud Metropolitano Norte,727,440,1167,0.38
+2017,0,Servicio de Salud Metropolitano Occidente,1256,334,1590,0.21
+2017,0,Servicio de Salud Metropolitano Oriente,237,117,354,0.33
+2017,0,Servicio de Salud Metropolitano Sur,949,271,1220,0.22
+2017,0,Servicio de Salud Metropolitano Sur Oriente,674,227,901,0.25
+2017,0,Servicio de Salud Osorno,295,94,389,0.24
+2017,0,Servicio de Salud Talcahuano,253,45,298,0.15
+2017,0,Servicio de Salud Tarapacá,539,218,757,0.29
+2017,0,Servicio de Salud Valparaíso San Antonio,380,143,523,0.27
+2017,0,Servicio de Salud Viña del Mar Quillota,1800,558,2358,0.24
+2017,0,Servicio de Salud Ñuble,509,76,585,0.13
+2017,1,Servicio de Salud Aconcagua,389,227,616,0.37
+2017,1,Servicio de Salud Antofagasta,424,293,717,0.41
+2017,1,Servicio de Salud Araucanía Norte,86,115,201,0.57
+2017,1,Servicio de Salud Araucanía Sur,941,401,1342,0.3
+2017,1,Servicio de Salud Arauco,75,66,141,0.47
+2017,1,Servicio de Salud Arica y Parinacota,135,166,301,0.55
+2017,1,Servicio de Salud Atacama,269,93,362,0.26
+2017,1,Servicio de Salud Aysén,51,24,75,0.32
+2017,1,Servicio de Salud Biobío,515,375,890,0.42
+2017,1,Servicio de Salud Chiloé,141,150,291,0.52
+2017,1,Servicio de Salud Concepción,598,441,1039,0.42
+2017,1,Servicio de Salud Coquimbo,556,288,844,0.34
+2017,1,Servicio de Salud Del Libertador B.O'Higgins,1409,774,2183,0.35
+2017,1,Servicio de Salud Del Maule,942,546,1488,0.37
+2017,1,Servicio de Salud Del Reloncaví,621,500,1121,0.45
+2017,1,Servicio de Salud Los Rios,195,101,296,0.34
+2017,1,Servicio de Salud Magallanes,153,47,200,0.23
+2017,1,Servicio de Salud Metropolitano Central,843,684,1527,0.45
+2017,1,Servicio de Salud Metropolitano Norte,694,1008,1702,0.59
+2017,1,Servicio de Salud Metropolitano Occidente,1040,797,1837,0.43
+2017,1,Servicio de Salud Metropolitano Oriente,119,169,288,0.59
+2017,1,Servicio de Salud Metropolitano Sur,953,702,1655,0.42
+2017,1,Servicio de Salud Metropolitano Sur Oriente,498,363,861,0.42
+2017,1,Servicio de Salud Osorno,204,166,370,0.45
+2017,1,Servicio de Salud Talcahuano,207,101,308,0.33
+2017,1,Servicio de Salud Tarapacá,475,340,815,0.42
+2017,1,Servicio de Salud Valparaíso San Antonio,350,251,601,0.42
+2017,1,Servicio de Salud Viña del Mar Quillota,1274,1238,2512,0.49
+2017,1,Servicio de Salud Ñuble,298,113,411,0.27
+2017,2,Servicio de Salud Aconcagua,682,488,1170,0.42
+2017,2,Servicio de Salud Antofagasta,596,358,954,0.38
+2017,2,Servicio de Salud Araucanía Norte,182,165,347,0.48
+2017,2,Servicio de Salud Araucanía Sur,1337,787,2124,0.37
+2017,2,Servicio de Salud Arauco,83,67,150,0.45
+2017,2,Servicio de Salud Arica y Parinacota,10,30,40,0.75
+2017,2,Servicio de Salud Atacama,305,176,481,0.37
+2017,2,Servicio de Salud Aysén,56,32,88,0.36
+2017,2,Servicio de Salud Biobío,770,604,1374,0.44
+2017,2,Servicio de Salud Chiloé,301,364,665,0.55
+2017,2,Servicio de Salud Concepción,1079,892,1971,0.45
+2017,2,Servicio de Salud Coquimbo,859,458,1317,0.35
+2017,2,Servicio de Salud Del Libertador B.O'Higgins,1892,1165,3057,0.38
+2017,2,Servicio de Salud Del Maule,1347,1084,2431,0.45
+2017,2,Servicio de Salud Del Reloncaví,811,813,1624,0.5
+2017,2,Servicio de Salud Los Rios,496,252,748,0.34
+2017,2,Servicio de Salud Magallanes,354,149,503,0.3
+2017,2,Servicio de Salud Metropolitano Central,1021,1030,2051,0.5
+2017,2,Servicio de Salud Metropolitano Norte,854,931,1785,0.52
+2017,2,Servicio de Salud Metropolitano Occidente,1670,1611,3281,0.49
+2017,2,Servicio de Salud Metropolitano Oriente,337,373,710,0.53
+2017,2,Servicio de Salud Metropolitano Sur,1434,1058,2492,0.42
+2017,2,Servicio de Salud Metropolitano Sur Oriente,750,462,1212,0.38
+2017,2,Servicio de Salud Osorno,358,284,642,0.44
+2017,2,Servicio de Salud Talcahuano,340,174,514,0.34
+2017,2,Servicio de Salud Tarapacá,458,457,915,0.5
+2017,2,Servicio de Salud Valparaíso San Antonio,615,501,1116,0.45
+2017,2,Servicio de Salud Viña del Mar Quillota,1563,1370,2933,0.47
+2017,2,Servicio de Salud Ñuble,621,292,913,0.32
+2017,3,Servicio de Salud Aconcagua,194,210,404,0.52
+2017,3,Servicio de Salud Antofagasta,175,187,362,0.52
+2017,3,Servicio de Salud Araucanía Norte,63,113,176,0.64
+2017,3,Servicio de Salud Araucanía Sur,565,572,1137,0.5
+2017,3,Servicio de Salud Arauco,49,45,94,0.48
+2017,3,Servicio de Salud Arica y Parinacota,1,5,6,0.83
+2017,3,Servicio de Salud Atacama,71,91,162,0.56
+2017,3,Servicio de Salud Aysén,22,15,37,0.41
+2017,3,Servicio de Salud Biobío,179,195,374,0.52
+2017,3,Servicio de Salud Chiloé,89,233,322,0.72
+2017,3,Servicio de Salud Concepción,303,488,791,0.62
+2017,3,Servicio de Salud Coquimbo,276,313,589,0.53
+2017,3,Servicio de Salud Del Libertador B.O'Higgins,876,665,1541,0.43
+2017,3,Servicio de Salud Del Maule,462,524,986,0.53
+2017,3,Servicio de Salud Del Reloncaví,326,470,796,0.59
+2017,3,Servicio de Salud Los Rios,175,190,365,0.52
+2017,3,Servicio de Salud Magallanes,126,46,172,0.27
+2017,3,Servicio de Salud Metropolitano Central,594,890,1484,0.6
+2017,3,Servicio de Salud Metropolitano Norte,2,6,8,0.75
+2017,3,Servicio de Salud Metropolitano Occidente,944,1353,2297,0.59
+2017,3,Servicio de Salud Metropolitano Oriente,71,54,125,0.43
+2017,3,Servicio de Salud Metropolitano Sur,573,530,1103,0.48
+2017,3,Servicio de Salud Metropolitano Sur Oriente,231,264,495,0.53
+2017,3,Servicio de Salud Osorno,128,221,349,0.63
+2017,3,Servicio de Salud Talcahuano,43,52,95,0.55
+2017,3,Servicio de Salud Tarapacá,144,235,379,0.62
+2017,3,Servicio de Salud Valparaíso San Antonio,259,234,493,0.47
+2017,3,Servicio de Salud Viña del Mar Quillota,341,250,591,0.42
+2017,3,Servicio de Salud Ñuble,249,191,440,0.43
+2017,4,Servicio de Salud Aconcagua,186,195,381,0.51
+2017,4,Servicio de Salud Antofagasta,179,199,378,0.53
+2017,4,Servicio de Salud Araucanía Norte,79,120,199,0.6
+2017,4,Servicio de Salud Araucanía Sur,516,614,1130,0.54
+2017,4,Servicio de Salud Arauco,61,80,141,0.57
+2017,4,Servicio de Salud Arica y Parinacota,5,6,11,0.55
+2017,4,Servicio de Salud Atacama,107,136,243,0.56
+2017,4,Servicio de Salud Aysén,37,65,102,0.64
+2017,4,Servicio de Salud Biobío,128,224,352,0.64
+2017,4,Servicio de Salud Chiloé,148,292,440,0.66
+2017,4,Servicio de Salud Concepción,371,604,975,0.62
+2017,4,Servicio de Salud Coquimbo,315,433,748,0.58
+2017,4,Servicio de Salud Del Libertador B.O'Higgins,707,436,1143,0.38
+2017,4,Servicio de Salud Del Maule,638,780,1418,0.55
+2017,4,Servicio de Salud Del Reloncaví,355,497,852,0.58
+2017,4,Servicio de Salud Los Rios,181,149,330,0.45
+2017,4,Servicio de Salud Magallanes,209,162,371,0.44
+2017,4,Servicio de Salud Metropolitano Central,541,908,1449,0.63
+2017,4,Servicio de Salud Metropolitano Norte,0,0,0,NA
+2017,4,Servicio de Salud Metropolitano Occidente,936,1549,2485,0.62
+2017,4,Servicio de Salud Metropolitano Oriente,65,72,137,0.53
+2017,4,Servicio de Salud Metropolitano Sur,430,483,913,0.53
+2017,4,Servicio de Salud Metropolitano Sur Oriente,223,311,534,0.58
+2017,4,Servicio de Salud Osorno,36,32,68,0.47
+2017,4,Servicio de Salud Talcahuano,45,53,98,0.54
+2017,4,Servicio de Salud Tarapacá,122,269,391,0.69
+2017,4,Servicio de Salud Valparaíso San Antonio,271,228,499,0.46
+2017,4,Servicio de Salud Viña del Mar Quillota,312,230,542,0.42
+2017,4,Servicio de Salud Ñuble,313,317,630,0.5
+2017,5,Servicio de Salud Aconcagua,119,111,230,0.48
+2017,5,Servicio de Salud Antofagasta,151,193,344,0.56
+2017,5,Servicio de Salud Araucanía Norte,23,32,55,0.58
+2017,5,Servicio de Salud Araucanía Sur,272,306,578,0.53
+2017,5,Servicio de Salud Arauco,23,27,50,0.54
+2017,5,Servicio de Salud Arica y Parinacota,1,3,4,0.75
+2017,5,Servicio de Salud Atacama,38,62,100,0.62
+2017,5,Servicio de Salud Aysén,32,59,91,0.65
+2017,5,Servicio de Salud Biobío,22,47,69,0.68
+2017,5,Servicio de Salud Chiloé,68,137,205,0.67
+2017,5,Servicio de Salud Concepción,194,323,517,0.62
+2017,5,Servicio de Salud Coquimbo,115,160,275,0.58
+2017,5,Servicio de Salud Del Libertador B.O'Higgins,491,328,819,0.4
+2017,5,Servicio de Salud Del Maule,304,371,675,0.55
+2017,5,Servicio de Salud Del Reloncaví,123,271,394,0.69
+2017,5,Servicio de Salud Los Rios,54,50,104,0.48
+2017,5,Servicio de Salud Magallanes,117,81,198,0.41
+2017,5,Servicio de Salud Metropolitano Central,370,669,1039,0.64
+2017,5,Servicio de Salud Metropolitano Norte,0,4,4,1
+2017,5,Servicio de Salud Metropolitano Occidente,556,908,1464,0.62
+2017,5,Servicio de Salud Metropolitano Oriente,40,50,90,0.56
+2017,5,Servicio de Salud Metropolitano Sur,271,311,582,0.53
+2017,5,Servicio de Salud Metropolitano Sur Oriente,131,174,305,0.57
+2017,5,Servicio de Salud Osorno,15,9,24,0.38
+2017,5,Servicio de Salud Talcahuano,18,25,43,0.58
+2017,5,Servicio de Salud Tarapacá,56,139,195,0.71
+2017,5,Servicio de Salud Valparaíso San Antonio,142,105,247,0.43
+2017,5,Servicio de Salud Viña del Mar Quillota,296,158,454,0.35
+2017,5,Servicio de Salud Ñuble,126,169,295,0.57
+2018,0,Servicio de Salud Aconcagua,1773,138,1911,0.07
+2018,0,Servicio de Salud Antofagasta,2300,503,2803,0.18
+2018,0,Servicio de Salud Araucanía Norte,1034,276,1310,0.21
+2018,0,Servicio de Salud Araucanía Sur,3423,732,4155,0.18
+2018,0,Servicio de Salud Arauco,892,122,1014,0.12
+2018,0,Servicio de Salud Arica y Parinacota,898,289,1187,0.24
+2018,0,Servicio de Salud Atacama,1589,133,1722,0.08
+2018,0,Servicio de Salud Aysén,472,37,509,0.07
+2018,0,Servicio de Salud Biobío,1919,316,2235,0.14
+2018,0,Servicio de Salud Chiloé,1053,97,1150,0.08
+2018,0,Servicio de Salud Concepción,1945,219,2164,0.1
+2018,0,Servicio de Salud Coquimbo,3218,304,3522,0.09
+2018,0,Servicio de Salud Del Libertador B.O'Higgins,3675,399,4074,0.1
+2018,0,Servicio de Salud Del Maule,5294,947,6241,0.15
+2018,0,Servicio de Salud Del Reloncaví,2331,246,2577,0.1
+2018,0,Servicio de Salud Los Rios,1166,167,1333,0.13
+2018,0,Servicio de Salud Magallanes,633,46,679,0.07
+2018,0,Servicio de Salud Metropolitano Central,3302,848,4150,0.2
+2018,0,Servicio de Salud Metropolitano Norte,2876,1098,3974,0.28
+2018,0,Servicio de Salud Metropolitano Occidente,5092,663,5755,0.12
+2018,0,Servicio de Salud Metropolitano Oriente,2366,266,2632,0.1
+2018,0,Servicio de Salud Metropolitano Sur,5659,1412,7071,0.2
+2018,0,Servicio de Salud Metropolitano Sur Oriente,6748,1187,7935,0.15
+2018,0,Servicio de Salud Osorno,1134,115,1249,0.09
+2018,0,Servicio de Salud Talcahuano,1257,210,1467,0.14
+2018,0,Servicio de Salud Tarapacá,1805,309,2114,0.15
+2018,0,Servicio de Salud Valparaíso San Antonio,2290,220,2510,0.09
+2018,0,Servicio de Salud Viña del Mar Quillota,4302,646,4948,0.13
+2018,0,Servicio de Salud Ñuble,2781,271,3052,0.09
+2018,1,Servicio de Salud Aconcagua,929,506,1435,0.35
+2018,1,Servicio de Salud Antofagasta,1607,1075,2682,0.4
+2018,1,Servicio de Salud Araucanía Norte,639,455,1094,0.42
+2018,1,Servicio de Salud Araucanía Sur,2278,1183,3461,0.34
+2018,1,Servicio de Salud Arauco,582,341,923,0.37
+2018,1,Servicio de Salud Arica y Parinacota,656,809,1465,0.55
+2018,1,Servicio de Salud Atacama,767,330,1097,0.3
+2018,1,Servicio de Salud Aysén,289,155,444,0.35
+2018,1,Servicio de Salud Biobío,1407,740,2147,0.34
+2018,1,Servicio de Salud Chiloé,666,243,909,0.27
+2018,1,Servicio de Salud Concepción,1372,836,2208,0.38
+2018,1,Servicio de Salud Coquimbo,2046,711,2757,0.26
+2018,1,Servicio de Salud Del Libertador B.O'Higgins,2656,937,3593,0.26
+2018,1,Servicio de Salud Del Maule,3866,1986,5852,0.34
+2018,1,Servicio de Salud Del Reloncaví,1210,738,1948,0.38
+2018,1,Servicio de Salud Los Rios,916,490,1406,0.35
+2018,1,Servicio de Salud Magallanes,539,94,633,0.15
+2018,1,Servicio de Salud Metropolitano Central,1930,1322,3252,0.41
+2018,1,Servicio de Salud Metropolitano Norte,1872,1561,3433,0.45
+2018,1,Servicio de Salud Metropolitano Occidente,2886,1923,4809,0.4
+2018,1,Servicio de Salud Metropolitano Oriente,1414,583,1997,0.29
+2018,1,Servicio de Salud Metropolitano Sur,3583,2458,6041,0.41
+2018,1,Servicio de Salud Metropolitano Sur Oriente,3767,2513,6280,0.4
+2018,1,Servicio de Salud Osorno,649,373,1022,0.36
+2018,1,Servicio de Salud Talcahuano,856,534,1390,0.38
+2018,1,Servicio de Salud Tarapacá,937,610,1547,0.39
+2018,1,Servicio de Salud Valparaíso San Antonio,1421,606,2027,0.3
+2018,1,Servicio de Salud Viña del Mar Quillota,2302,1400,3702,0.38
+2018,1,Servicio de Salud Ñuble,1540,547,2087,0.26
+2018,2,Servicio de Salud Aconcagua,1073,663,1736,0.38
+2018,2,Servicio de Salud Antofagasta,1717,1174,2891,0.41
+2018,2,Servicio de Salud Araucanía Norte,670,637,1307,0.49
+2018,2,Servicio de Salud Araucanía Sur,2442,1713,4155,0.41
+2018,2,Servicio de Salud Arauco,674,485,1159,0.42
+2018,2,Servicio de Salud Arica y Parinacota,254,360,614,0.59
+2018,2,Servicio de Salud Atacama,966,598,1564,0.38
+2018,2,Servicio de Salud Aysén,306,151,457,0.33
+2018,2,Servicio de Salud Biobío,1334,999,2333,0.43
+2018,2,Servicio de Salud Chiloé,813,467,1280,0.36
+2018,2,Servicio de Salud Concepción,1474,1132,2606,0.43
+2018,2,Servicio de Salud Coquimbo,2157,1131,3288,0.34
+2018,2,Servicio de Salud Del Libertador B.O'Higgins,2792,1295,4087,0.32
+2018,2,Servicio de Salud Del Maule,4097,3185,7282,0.44
+2018,2,Servicio de Salud Del Reloncaví,1370,1037,2407,0.43
+2018,2,Servicio de Salud Los Rios,972,771,1743,0.44
+2018,2,Servicio de Salud Magallanes,625,205,830,0.25
+2018,2,Servicio de Salud Metropolitano Central,2303,1767,4070,0.43
+2018,2,Servicio de Salud Metropolitano Norte,2002,1584,3586,0.44
+2018,2,Servicio de Salud Metropolitano Occidente,3061,2253,5314,0.42
+2018,2,Servicio de Salud Metropolitano Oriente,1865,929,2794,0.33
+2018,2,Servicio de Salud Metropolitano Sur,3769,3034,6803,0.45
+2018,2,Servicio de Salud Metropolitano Sur Oriente,4923,3457,8380,0.41
+2018,2,Servicio de Salud Osorno,779,605,1384,0.44
+2018,2,Servicio de Salud Talcahuano,1070,839,1909,0.44
+2018,2,Servicio de Salud Tarapacá,911,716,1627,0.44
+2018,2,Servicio de Salud Valparaíso San Antonio,1623,1041,2664,0.39
+2018,2,Servicio de Salud Viña del Mar Quillota,2513,1814,4327,0.42
+2018,2,Servicio de Salud Ñuble,1844,909,2753,0.33
+2018,3,Servicio de Salud Aconcagua,700,675,1375,0.49
+2018,3,Servicio de Salud Antofagasta,921,1076,1997,0.54
+2018,3,Servicio de Salud Araucanía Norte,359,498,857,0.58
+2018,3,Servicio de Salud Araucanía Sur,1461,1576,3037,0.52
+2018,3,Servicio de Salud Arauco,351,377,728,0.52
+2018,3,Servicio de Salud Arica y Parinacota,68,179,247,0.72
+2018,3,Servicio de Salud Atacama,391,396,787,0.5
+2018,3,Servicio de Salud Aysén,186,218,404,0.54
+2018,3,Servicio de Salud Biobío,505,615,1120,0.55
+2018,3,Servicio de Salud Chiloé,390,511,901,0.57
+2018,3,Servicio de Salud Concepción,890,1286,2176,0.59
+2018,3,Servicio de Salud Coquimbo,1311,1210,2521,0.48
+2018,3,Servicio de Salud Del Libertador B.O'Higgins,1556,1100,2656,0.41
+2018,3,Servicio de Salud Del Maule,2222,2294,4516,0.51
+2018,3,Servicio de Salud Del Reloncaví,880,989,1869,0.53
+2018,3,Servicio de Salud Los Rios,558,742,1300,0.57
+2018,3,Servicio de Salud Magallanes,407,250,657,0.38
+2018,3,Servicio de Salud Metropolitano Central,1698,1715,3413,0.5
+2018,3,Servicio de Salud Metropolitano Norte,1432,1612,3044,0.53
+2018,3,Servicio de Salud Metropolitano Occidente,1844,2146,3990,0.54
+2018,3,Servicio de Salud Metropolitano Oriente,1192,1046,2238,0.47
+2018,3,Servicio de Salud Metropolitano Sur,2814,3081,5895,0.52
+2018,3,Servicio de Salud Metropolitano Sur Oriente,3476,3367,6843,0.49
+2018,3,Servicio de Salud Osorno,652,646,1298,0.5
+2018,3,Servicio de Salud Talcahuano,699,921,1620,0.57
+2018,3,Servicio de Salud Tarapacá,529,848,1377,0.62
+2018,3,Servicio de Salud Valparaíso San Antonio,1041,1132,2173,0.52
+2018,3,Servicio de Salud Viña del Mar Quillota,1802,1968,3770,0.52
+2018,3,Servicio de Salud Ñuble,808,778,1586,0.49
+2018,4,Servicio de Salud Aconcagua,624,788,1412,0.56
+2018,4,Servicio de Salud Antofagasta,702,1073,1775,0.6
+2018,4,Servicio de Salud Araucanía Norte,370,638,1008,0.63
+2018,4,Servicio de Salud Araucanía Sur,1546,2049,3595,0.57
+2018,4,Servicio de Salud Arauco,318,447,765,0.58
+2018,4,Servicio de Salud Arica y Parinacota,153,340,493,0.69
+2018,4,Servicio de Salud Atacama,551,719,1270,0.57
+2018,4,Servicio de Salud Aysén,228,282,510,0.55
+2018,4,Servicio de Salud Biobío,402,724,1126,0.64
+2018,4,Servicio de Salud Chiloé,398,643,1041,0.62
+2018,4,Servicio de Salud Concepción,857,1642,2499,0.66
+2018,4,Servicio de Salud Coquimbo,1275,1541,2816,0.55
+2018,4,Servicio de Salud Del Libertador B.O'Higgins,1587,1411,2998,0.47
+2018,4,Servicio de Salud Del Maule,2893,3194,6087,0.52
+2018,4,Servicio de Salud Del Reloncaví,866,1194,2060,0.58
+2018,4,Servicio de Salud Los Rios,676,1099,1775,0.62
+2018,4,Servicio de Salud Magallanes,503,445,948,0.47
+2018,4,Servicio de Salud Metropolitano Central,1735,2044,3779,0.54
+2018,4,Servicio de Salud Metropolitano Norte,1291,1779,3070,0.58
+2018,4,Servicio de Salud Metropolitano Occidente,1520,2373,3893,0.61
+2018,4,Servicio de Salud Metropolitano Oriente,1139,1316,2455,0.54
+2018,4,Servicio de Salud Metropolitano Sur,2651,3607,6258,0.58
+2018,4,Servicio de Salud Metropolitano Sur Oriente,3576,4239,7815,0.54
+2018,4,Servicio de Salud Osorno,680,763,1443,0.53
+2018,4,Servicio de Salud Talcahuano,775,1222,1997,0.61
+2018,4,Servicio de Salud Tarapacá,604,1049,1653,0.63
+2018,4,Servicio de Salud Valparaíso San Antonio,1048,1281,2329,0.55
+2018,4,Servicio de Salud Viña del Mar Quillota,1757,2399,4156,0.58
+2018,4,Servicio de Salud Ñuble,1111,1363,2474,0.55
+2018,5,Servicio de Salud Aconcagua,519,620,1139,0.54
+2018,5,Servicio de Salud Antofagasta,677,1178,1855,0.64
+2018,5,Servicio de Salud Araucanía Norte,246,496,742,0.67
+2018,5,Servicio de Salud Araucanía Sur,1099,1550,2649,0.59
+2018,5,Servicio de Salud Arauco,132,229,361,0.63
+2018,5,Servicio de Salud Arica y Parinacota,35,108,143,0.76
+2018,5,Servicio de Salud Atacama,252,505,757,0.67
+2018,5,Servicio de Salud Aysén,174,234,408,0.57
+2018,5,Servicio de Salud Biobío,213,381,594,0.64
+2018,5,Servicio de Salud Chiloé,269,520,789,0.66
+2018,5,Servicio de Salud Concepción,574,1421,1995,0.71
+2018,5,Servicio de Salud Coquimbo,837,1153,1990,0.58
+2018,5,Servicio de Salud Del Libertador B.O'Higgins,1036,1091,2127,0.51
+2018,5,Servicio de Salud Del Maule,1517,2245,3762,0.6
+2018,5,Servicio de Salud Del Reloncaví,521,963,1484,0.65
+2018,5,Servicio de Salud Los Rios,460,931,1391,0.67
+2018,5,Servicio de Salud Magallanes,379,376,755,0.5
+2018,5,Servicio de Salud Metropolitano Central,1309,1773,3082,0.58
+2018,5,Servicio de Salud Metropolitano Norte,1017,1729,2746,0.63
+2018,5,Servicio de Salud Metropolitano Occidente,1202,2047,3249,0.63
+2018,5,Servicio de Salud Metropolitano Oriente,809,1035,1844,0.56
+2018,5,Servicio de Salud Metropolitano Sur,2126,3254,5380,0.6
+2018,5,Servicio de Salud Metropolitano Sur Oriente,2684,3665,6349,0.58
+2018,5,Servicio de Salud Osorno,580,666,1246,0.53
+2018,5,Servicio de Salud Talcahuano,483,960,1443,0.67
+2018,5,Servicio de Salud Tarapacá,663,816,1479,0.55
+2018,5,Servicio de Salud Valparaíso San Antonio,843,1294,2137,0.61
+2018,5,Servicio de Salud Viña del Mar Quillota,1410,2203,3613,0.61
+2018,5,Servicio de Salud Ñuble,645,968,1613,0.6
+2018,6,Servicio de Salud Aconcagua,808,910,1718,0.53
+2018,6,Servicio de Salud Antofagasta,1842,2958,4800,0.62
+2018,6,Servicio de Salud Araucanía Norte,744,1335,2079,0.64
+2018,6,Servicio de Salud Araucanía Sur,2474,4304,6778,0.63
+2018,6,Servicio de Salud Arauco,195,565,760,0.74
+2018,6,Servicio de Salud Arica y Parinacota,655,1463,2118,0.69
+2018,6,Servicio de Salud Atacama,1258,1538,2796,0.55
+2018,6,Servicio de Salud Aysén,320,449,769,0.58
+2018,6,Servicio de Salud Biobío,1044,2031,3075,0.66
+2018,6,Servicio de Salud Chiloé,615,1298,1913,0.68
+2018,6,Servicio de Salud Concepción,1504,3334,4838,0.69
+2018,6,Servicio de Salud Coquimbo,1874,2314,4188,0.55
+2018,6,Servicio de Salud Del Libertador B.O'Higgins,3742,3775,7517,0.5
+2018,6,Servicio de Salud Del Maule,6220,6728,12948,0.52
+2018,6,Servicio de Salud Del Reloncaví,1409,2266,3675,0.62
+2018,6,Servicio de Salud Los Rios,1303,1993,3296,0.6
+2018,6,Servicio de Salud Magallanes,562,619,1181,0.52
+2018,6,Servicio de Salud Metropolitano Central,2270,2859,5129,0.56
+2018,6,Servicio de Salud Metropolitano Norte,2663,4771,7434,0.64
+2018,6,Servicio de Salud Metropolitano Occidente,3210,4595,7805,0.59
+2018,6,Servicio de Salud Metropolitano Oriente,1471,1929,3400,0.57
+2018,6,Servicio de Salud Metropolitano Sur,4406,6288,10694,0.59
+2018,6,Servicio de Salud Metropolitano Sur Oriente,5513,6625,12138,0.55
+2018,6,Servicio de Salud Osorno,1150,1248,2398,0.52
+2018,6,Servicio de Salud Talcahuano,1052,1602,2654,0.6
+2018,6,Servicio de Salud Tarapacá,1435,1942,3377,0.58
+2018,6,Servicio de Salud Valparaíso San Antonio,1770,2540,4310,0.59
+2018,6,Servicio de Salud Viña del Mar Quillota,2486,3885,6371,0.61
+2018,6,Servicio de Salud Ñuble,2066,2744,4810,0.57
+2019,0,Servicio de Salud Aconcagua,1706,321,2027,0.16
+2019,0,Servicio de Salud Antofagasta,2449,504,2953,0.17
+2019,0,Servicio de Salud Araucanía Norte,1151,410,1561,0.26
+2019,0,Servicio de Salud Araucanía Sur,4278,723,5001,0.14
+2019,0,Servicio de Salud Arauco,802,290,1092,0.27
+2019,0,Servicio de Salud Arica y Parinacota,1047,144,1191,0.12
+2019,0,Servicio de Salud Atacama,1303,221,1524,0.15
+2019,0,Servicio de Salud Aysén,507,124,631,0.2
+2019,0,Servicio de Salud Biobío,2321,281,2602,0.11
+2019,0,Servicio de Salud Chiloé,1016,168,1184,0.14
+2019,0,Servicio de Salud Concepción,2130,382,2512,0.15
+2019,0,Servicio de Salud Coquimbo,3988,508,4496,0.11
+2019,0,Servicio de Salud Del Libertador B.O'Higgins,4614,551,5165,0.11
+2019,0,Servicio de Salud Del Maule,5408,1159,6567,0.18
+2019,0,Servicio de Salud Del Reloncaví,2152,614,2766,0.22
+2019,0,Servicio de Salud Los Rios,1509,436,1945,0.22
+2019,0,Servicio de Salud Magallanes,766,109,875,0.12
+2019,0,Servicio de Salud Metropolitano Central,2811,1265,4076,0.31
+2019,0,Servicio de Salud Metropolitano Norte,3495,1014,4509,0.22
+2019,0,Servicio de Salud Metropolitano Occidente,5538,1946,7484,0.26
+2019,0,Servicio de Salud Metropolitano Oriente,2624,655,3279,0.2
+2019,0,Servicio de Salud Metropolitano Sur,5692,1805,7497,0.24
+2019,0,Servicio de Salud Metropolitano Sur Oriente,6864,1573,8437,0.19
+2019,0,Servicio de Salud Osorno,1192,405,1597,0.25
+2019,0,Servicio de Salud Talcahuano,1635,297,1932,0.15
+2019,0,Servicio de Salud Tarapacá,1168,580,1748,0.33
+2019,0,Servicio de Salud Valparaíso San Antonio,2676,225,2901,0.08
+2019,0,Servicio de Salud Viña del Mar Quillota,4646,1021,5667,0.18
+2019,0,Servicio de Salud Ñuble,2377,544,2921,0.19
+2019,1,Servicio de Salud Aconcagua,924,466,1390,0.34
+2019,1,Servicio de Salud Antofagasta,1947,698,2645,0.26
+2019,1,Servicio de Salud Araucanía Norte,788,508,1296,0.39
+2019,1,Servicio de Salud Araucanía Sur,2439,1034,3473,0.3
+2019,1,Servicio de Salud Arauco,559,327,886,0.37
+2019,1,Servicio de Salud Arica y Parinacota,797,582,1379,0.42
+2019,1,Servicio de Salud Atacama,659,251,910,0.28
+2019,1,Servicio de Salud Aysén,400,191,591,0.32
+2019,1,Servicio de Salud Biobío,1493,702,2195,0.32
+2019,1,Servicio de Salud Chiloé,575,195,770,0.25
+2019,1,Servicio de Salud Concepción,1401,751,2152,0.35
+2019,1,Servicio de Salud Coquimbo,2361,800,3161,0.25
+2019,1,Servicio de Salud Del Libertador B.O'Higgins,2874,981,3855,0.25
+2019,1,Servicio de Salud Del Maule,3672,1746,5418,0.32
+2019,1,Servicio de Salud Del Reloncaví,1208,828,2036,0.41
+2019,1,Servicio de Salud Los Rios,1111,645,1756,0.37
+2019,1,Servicio de Salud Magallanes,563,132,695,0.19
+2019,1,Servicio de Salud Metropolitano Central,1911,1345,3256,0.41
+2019,1,Servicio de Salud Metropolitano Norte,2398,1515,3913,0.39
+2019,1,Servicio de Salud Metropolitano Occidente,2915,2159,5074,0.43
+2019,1,Servicio de Salud Metropolitano Oriente,1703,847,2550,0.33
+2019,1,Servicio de Salud Metropolitano Sur,3666,2318,5984,0.39
+2019,1,Servicio de Salud Metropolitano Sur Oriente,3623,2010,5633,0.36
+2019,1,Servicio de Salud Osorno,608,407,1015,0.4
+2019,1,Servicio de Salud Talcahuano,1063,512,1575,0.33
+2019,1,Servicio de Salud Tarapacá,799,585,1384,0.42
+2019,1,Servicio de Salud Valparaíso San Antonio,1359,590,1949,0.3
+2019,1,Servicio de Salud Viña del Mar Quillota,2579,1573,4152,0.38
+2019,1,Servicio de Salud Ñuble,1572,597,2169,0.28
+2019,2,Servicio de Salud Aconcagua,943,534,1477,0.36
+2019,2,Servicio de Salud Antofagasta,1479,737,2216,0.33
+2019,2,Servicio de Salud Araucanía Norte,652,649,1301,0.5
+2019,2,Servicio de Salud Araucanía Sur,2236,1258,3494,0.36
+2019,2,Servicio de Salud Arauco,668,399,1067,0.37
+2019,2,Servicio de Salud Arica y Parinacota,363,440,803,0.55
+2019,2,Servicio de Salud Atacama,725,342,1067,0.32
+2019,2,Servicio de Salud Aysén,333,195,528,0.37
+2019,2,Servicio de Salud Biobío,1200,793,1993,0.4
+2019,2,Servicio de Salud Chiloé,621,305,926,0.33
+2019,2,Servicio de Salud Concepción,1374,878,2252,0.39
+2019,2,Servicio de Salud Coquimbo,2024,1031,3055,0.34
+2019,2,Servicio de Salud Del Libertador B.O'Higgins,2471,1163,3634,0.32
+2019,2,Servicio de Salud Del Maule,3385,2149,5534,0.39
+2019,2,Servicio de Salud Del Reloncaví,1217,926,2143,0.43
+2019,2,Servicio de Salud Los Rios,988,815,1803,0.45
+2019,2,Servicio de Salud Magallanes,529,207,736,0.28
+2019,2,Servicio de Salud Metropolitano Central,1657,1190,2847,0.42
+2019,2,Servicio de Salud Metropolitano Norte,1802,1290,3092,0.42
+2019,2,Servicio de Salud Metropolitano Occidente,2750,2188,4938,0.44
+2019,2,Servicio de Salud Metropolitano Oriente,1575,1012,2587,0.39
+2019,2,Servicio de Salud Metropolitano Sur,3025,2301,5326,0.43
+2019,2,Servicio de Salud Metropolitano Sur Oriente,3608,2486,6094,0.41
+2019,2,Servicio de Salud Osorno,597,502,1099,0.46
+2019,2,Servicio de Salud Talcahuano,1002,619,1621,0.38
+2019,2,Servicio de Salud Tarapacá,775,560,1335,0.42
+2019,2,Servicio de Salud Valparaíso San Antonio,1153,814,1967,0.41
+2019,2,Servicio de Salud Viña del Mar Quillota,2264,1651,3915,0.42
+2019,2,Servicio de Salud Ñuble,1604,664,2268,0.29
+2019,3,Servicio de Salud Aconcagua,720,526,1246,0.42
+2019,3,Servicio de Salud Antofagasta,895,782,1677,0.47
+2019,3,Servicio de Salud Araucanía Norte,397,525,922,0.57
+2019,3,Servicio de Salud Araucanía Sur,1260,1126,2386,0.47
+2019,3,Servicio de Salud Arauco,321,294,615,0.48
+2019,3,Servicio de Salud Arica y Parinacota,167,278,445,0.62
+2019,3,Servicio de Salud Atacama,265,243,508,0.48
+2019,3,Servicio de Salud Aysén,213,191,404,0.47
+2019,3,Servicio de Salud Biobío,603,667,1270,0.53
+2019,3,Servicio de Salud Chiloé,364,348,712,0.49
+2019,3,Servicio de Salud Concepción,911,934,1845,0.51
+2019,3,Servicio de Salud Coquimbo,1222,1070,2292,0.47
+2019,3,Servicio de Salud Del Libertador B.O'Higgins,1374,996,2370,0.42
+2019,3,Servicio de Salud Del Maule,2173,2007,4180,0.48
+2019,3,Servicio de Salud Del Reloncaví,1010,963,1973,0.49
+2019,3,Servicio de Salud Los Rios,616,746,1362,0.55
+2019,3,Servicio de Salud Magallanes,358,193,551,0.35
+2019,3,Servicio de Salud Metropolitano Central,1345,1133,2478,0.46
+2019,3,Servicio de Salud Metropolitano Norte,1475,1214,2689,0.45
+2019,3,Servicio de Salud Metropolitano Occidente,1980,1976,3956,0.5
+2019,3,Servicio de Salud Metropolitano Oriente,1219,1037,2256,0.46
+2019,3,Servicio de Salud Metropolitano Sur,2292,2533,4825,0.52
+2019,3,Servicio de Salud Metropolitano Sur Oriente,2900,2525,5425,0.47
+2019,3,Servicio de Salud Osorno,525,557,1082,0.51
+2019,3,Servicio de Salud Talcahuano,655,689,1344,0.51
+2019,3,Servicio de Salud Tarapacá,472,672,1144,0.59
+2019,3,Servicio de Salud Valparaíso San Antonio,958,949,1907,0.5
+2019,3,Servicio de Salud Viña del Mar Quillota,1777,1739,3516,0.49
+2019,3,Servicio de Salud Ñuble,880,568,1448,0.39
+2019,4,Servicio de Salud Aconcagua,666,634,1300,0.49
+2019,4,Servicio de Salud Antofagasta,871,845,1716,0.49
+2019,4,Servicio de Salud Araucanía Norte,414,601,1015,0.59
+2019,4,Servicio de Salud Araucanía Sur,1341,1334,2675,0.5
+2019,4,Servicio de Salud Arauco,289,325,614,0.53
+2019,4,Servicio de Salud Arica y Parinacota,221,424,645,0.66
+2019,4,Servicio de Salud Atacama,430,463,893,0.52
+2019,4,Servicio de Salud Aysén,294,274,568,0.48
+2019,4,Servicio de Salud Biobío,461,620,1081,0.57
+2019,4,Servicio de Salud Chiloé,354,534,888,0.6
+2019,4,Servicio de Salud Concepción,831,1144,1975,0.58
+2019,4,Servicio de Salud Coquimbo,1151,1170,2321,0.5
+2019,4,Servicio de Salud Del Libertador B.O'Higgins,1442,1295,2737,0.47
+2019,4,Servicio de Salud Del Maule,2688,2516,5204,0.48
+2019,4,Servicio de Salud Del Reloncaví,918,1071,1989,0.54
+2019,4,Servicio de Salud Los Rios,717,1055,1772,0.6
+2019,4,Servicio de Salud Magallanes,437,317,754,0.42
+2019,4,Servicio de Salud Metropolitano Central,1451,1344,2795,0.48
+2019,4,Servicio de Salud Metropolitano Norte,1242,1295,2537,0.51
+2019,4,Servicio de Salud Metropolitano Occidente,1822,2253,4075,0.55
+2019,4,Servicio de Salud Metropolitano Oriente,1203,1240,2443,0.51
+2019,4,Servicio de Salud Metropolitano Sur,2193,2801,4994,0.56
+2019,4,Servicio de Salud Metropolitano Sur Oriente,2727,2934,5661,0.52
+2019,4,Servicio de Salud Osorno,579,588,1167,0.5
+2019,4,Servicio de Salud Talcahuano,735,873,1608,0.54
+2019,4,Servicio de Salud Tarapacá,615,801,1416,0.57
+2019,4,Servicio de Salud Valparaíso San Antonio,1014,1210,2224,0.54
+2019,4,Servicio de Salud Viña del Mar Quillota,1695,1987,3682,0.54
+2019,4,Servicio de Salud Ñuble,923,805,1728,0.47
+2019,5,Servicio de Salud Aconcagua,559,515,1074,0.48
+2019,5,Servicio de Salud Antofagasta,735,871,1606,0.54
+2019,5,Servicio de Salud Araucanía Norte,307,626,933,0.67
+2019,5,Servicio de Salud Araucanía Sur,935,1113,2048,0.54
+2019,5,Servicio de Salud Arauco,164,214,378,0.57
+2019,5,Servicio de Salud Arica y Parinacota,56,195,251,0.78
+2019,5,Servicio de Salud Atacama,236,332,568,0.58
+2019,5,Servicio de Salud Aysén,215,312,527,0.59
+2019,5,Servicio de Salud Biobío,193,414,607,0.68
+2019,5,Servicio de Salud Chiloé,230,444,674,0.66
+2019,5,Servicio de Salud Concepción,610,1045,1655,0.63
+2019,5,Servicio de Salud Coquimbo,825,1022,1847,0.55
+2019,5,Servicio de Salud Del Libertador B.O'Higgins,943,1108,2051,0.54
+2019,5,Servicio de Salud Del Maule,1768,2246,4014,0.56
+2019,5,Servicio de Salud Del Reloncaví,669,894,1563,0.57
+2019,5,Servicio de Salud Los Rios,462,787,1249,0.63
+2019,5,Servicio de Salud Magallanes,385,326,711,0.46
+2019,5,Servicio de Salud Metropolitano Central,1180,1244,2424,0.51
+2019,5,Servicio de Salud Metropolitano Norte,1003,1461,2464,0.59
+2019,5,Servicio de Salud Metropolitano Occidente,1418,2204,3622,0.61
+2019,5,Servicio de Salud Metropolitano Oriente,881,1199,2080,0.58
+2019,5,Servicio de Salud Metropolitano Sur,1832,2649,4481,0.59
+2019,5,Servicio de Salud Metropolitano Sur Oriente,2191,2807,4998,0.56
+2019,5,Servicio de Salud Osorno,538,568,1106,0.51
+2019,5,Servicio de Salud Talcahuano,549,765,1314,0.58
+2019,5,Servicio de Salud Tarapacá,553,768,1321,0.58
+2019,5,Servicio de Salud Valparaíso San Antonio,825,1130,1955,0.58
+2019,5,Servicio de Salud Viña del Mar Quillota,1282,1915,3197,0.6
+2019,5,Servicio de Salud Ñuble,620,679,1299,0.52
+2019,6,Servicio de Salud Aconcagua,733,873,1606,0.54
+2019,6,Servicio de Salud Antofagasta,1581,2570,4151,0.62
+2019,6,Servicio de Salud Araucanía Norte,642,1072,1714,0.63
+2019,6,Servicio de Salud Araucanía Sur,2049,3367,5416,0.62
+2019,6,Servicio de Salud Arauco,399,615,1014,0.61
+2019,6,Servicio de Salud Arica y Parinacota,547,1214,1761,0.69
+2019,6,Servicio de Salud Atacama,1095,1344,2439,0.55
+2019,6,Servicio de Salud Aysén,418,527,945,0.56
+2019,6,Servicio de Salud Biobío,969,2522,3491,0.72
+2019,6,Servicio de Salud Chiloé,563,1054,1617,0.65
+2019,6,Servicio de Salud Concepción,1317,2295,3612,0.64
+2019,6,Servicio de Salud Coquimbo,1880,2567,4447,0.58
+2019,6,Servicio de Salud Del Libertador B.O'Higgins,2646,3279,5925,0.55
+2019,6,Servicio de Salud Del Maule,4348,6377,10725,0.59
+2019,6,Servicio de Salud Del Reloncaví,1364,1779,3143,0.57
+2019,6,Servicio de Salud Los Rios,1002,1651,2653,0.62
+2019,6,Servicio de Salud Magallanes,566,512,1078,0.47
+2019,6,Servicio de Salud Metropolitano Central,2502,2434,4936,0.49
+2019,6,Servicio de Salud Metropolitano Norte,2702,3686,6388,0.58
+2019,6,Servicio de Salud Metropolitano Occidente,2773,3752,6525,0.58
+2019,6,Servicio de Salud Metropolitano Oriente,1922,2176,4098,0.53
+2019,6,Servicio de Salud Metropolitano Sur,3459,4745,8204,0.58
+2019,6,Servicio de Salud Metropolitano Sur Oriente,4399,5261,9660,0.54
+2019,6,Servicio de Salud Osorno,908,1163,2071,0.56
+2019,6,Servicio de Salud Talcahuano,984,1242,2226,0.56
+2019,6,Servicio de Salud Tarapacá,938,1659,2597,0.64
+2019,6,Servicio de Salud Valparaíso San Antonio,1352,2063,3415,0.6
+2019,6,Servicio de Salud Viña del Mar Quillota,2326,3372,5698,0.59
+2019,6,Servicio de Salud Ñuble,1620,1926,3546,0.54
+2020,0,Servicio de Salud Aconcagua,912,192,1104,0.17
+2020,0,Servicio de Salud Antofagasta,1086,303,1389,0.22
+2020,0,Servicio de Salud Araucanía Norte,794,278,1072,0.26
+2020,0,Servicio de Salud Araucanía Sur,1631,458,2089,0.22
+2020,0,Servicio de Salud Arauco,568,326,894,0.36
+2020,0,Servicio de Salud Arica y Parinacota,431,320,751,0.43
+2020,0,Servicio de Salud Atacama,524,135,659,0.2
+2020,0,Servicio de Salud Aysén,368,66,434,0.15
+2020,0,Servicio de Salud Biobío,1115,74,1189,0.06
+2020,0,Servicio de Salud Chiloé,424,108,532,0.2
+2020,0,Servicio de Salud Concepción,1286,399,1685,0.24
+2020,0,Servicio de Salud Coquimbo,2246,730,2976,0.25
+2020,0,Servicio de Salud Del Libertador B.O'Higgins,2046,852,2898,0.29
+2020,0,Servicio de Salud Del Maule,2578,764,3342,0.23
+2020,0,Servicio de Salud Del Reloncaví,616,175,791,0.22
+2020,0,Servicio de Salud Los Rios,484,137,621,0.22
+2020,0,Servicio de Salud Magallanes,415,194,609,0.32
+2020,0,Servicio de Salud Metropolitano Central,2052,1209,3261,0.37
+2020,0,Servicio de Salud Metropolitano Norte,1853,1129,2982,0.38
+2020,0,Servicio de Salud Metropolitano Occidente,3263,1444,4707,0.31
+2020,0,Servicio de Salud Metropolitano Oriente,907,408,1315,0.31
+2020,0,Servicio de Salud Metropolitano Sur,2374,1007,3381,0.3
+2020,0,Servicio de Salud Metropolitano Sur Oriente,2633,1122,3755,0.3
+2020,0,Servicio de Salud Osorno,1033,364,1397,0.26
+2020,0,Servicio de Salud Talcahuano,604,121,725,0.17
+2020,0,Servicio de Salud Tarapacá,340,334,674,0.5
+2020,0,Servicio de Salud Valparaíso San Antonio,1240,409,1649,0.25
+2020,0,Servicio de Salud Viña del Mar Quillota,1959,708,2667,0.27
+2020,0,Servicio de Salud Ñuble,1393,410,1803,0.23
+2020,1,Servicio de Salud Aconcagua,362,166,528,0.31
+2020,1,Servicio de Salud Antofagasta,745,356,1101,0.32
+2020,1,Servicio de Salud Araucanía Norte,479,352,831,0.42
+2020,1,Servicio de Salud Araucanía Sur,948,494,1442,0.34
+2020,1,Servicio de Salud Arauco,403,265,668,0.4
+2020,1,Servicio de Salud Arica y Parinacota,412,389,801,0.49
+2020,1,Servicio de Salud Atacama,370,119,489,0.24
+2020,1,Servicio de Salud Aysén,99,45,144,0.31
+2020,1,Servicio de Salud Biobío,734,335,1069,0.31
+2020,1,Servicio de Salud Chiloé,251,99,350,0.28
+2020,1,Servicio de Salud Concepción,759,363,1122,0.32
+2020,1,Servicio de Salud Coquimbo,1492,657,2149,0.31
+2020,1,Servicio de Salud Del Libertador B.O'Higgins,1194,503,1697,0.3
+2020,1,Servicio de Salud Del Maule,1777,862,2639,0.33
+2020,1,Servicio de Salud Del Reloncaví,437,250,687,0.36
+2020,1,Servicio de Salud Los Rios,413,189,602,0.31
+2020,1,Servicio de Salud Magallanes,342,179,521,0.34
+2020,1,Servicio de Salud Metropolitano Central,1571,1256,2827,0.44
+2020,1,Servicio de Salud Metropolitano Norte,1178,1032,2210,0.47
+2020,1,Servicio de Salud Metropolitano Occidente,1735,1100,2835,0.39
+2020,1,Servicio de Salud Metropolitano Oriente,651,352,1003,0.35
+2020,1,Servicio de Salud Metropolitano Sur,1924,1260,3184,0.4
+2020,1,Servicio de Salud Metropolitano Sur Oriente,1760,1335,3095,0.43
+2020,1,Servicio de Salud Osorno,494,247,741,0.33
+2020,1,Servicio de Salud Talcahuano,439,196,635,0.31
+2020,1,Servicio de Salud Tarapacá,243,258,501,0.51
+2020,1,Servicio de Salud Valparaíso San Antonio,690,403,1093,0.37
+2020,1,Servicio de Salud Viña del Mar Quillota,1379,780,2159,0.36
+2020,1,Servicio de Salud Ñuble,764,300,1064,0.28
+2020,2,Servicio de Salud Aconcagua,327,199,526,0.38
+2020,2,Servicio de Salud Antofagasta,470,326,796,0.41
+2020,2,Servicio de Salud Araucanía Norte,335,325,660,0.49
+2020,2,Servicio de Salud Araucanía Sur,734,497,1231,0.4
+2020,2,Servicio de Salud Arauco,288,215,503,0.43
+2020,2,Servicio de Salud Arica y Parinacota,183,252,435,0.58
+2020,2,Servicio de Salud Atacama,314,128,442,0.29
+2020,2,Servicio de Salud Aysén,129,71,200,0.36
+2020,2,Servicio de Salud Biobío,478,371,849,0.44
+2020,2,Servicio de Salud Chiloé,164,113,277,0.41
+2020,2,Servicio de Salud Concepción,593,356,949,0.38
+2020,2,Servicio de Salud Coquimbo,944,487,1431,0.34
+2020,2,Servicio de Salud Del Libertador B.O'Higgins,887,482,1369,0.35
+2020,2,Servicio de Salud Del Maule,1343,873,2216,0.39
+2020,2,Servicio de Salud Del Reloncaví,461,294,755,0.39
+2020,2,Servicio de Salud Los Rios,260,226,486,0.47
+2020,2,Servicio de Salud Magallanes,315,182,497,0.37
+2020,2,Servicio de Salud Metropolitano Central,1142,761,1903,0.4
+2020,2,Servicio de Salud Metropolitano Norte,827,640,1467,0.44
+2020,2,Servicio de Salud Metropolitano Occidente,1366,916,2282,0.4
+2020,2,Servicio de Salud Metropolitano Oriente,525,321,846,0.38
+2020,2,Servicio de Salud Metropolitano Sur,1572,1054,2626,0.4
+2020,2,Servicio de Salud Metropolitano Sur Oriente,1312,946,2258,0.42
+2020,2,Servicio de Salud Osorno,321,269,590,0.46
+2020,2,Servicio de Salud Talcahuano,419,213,632,0.34
+2020,2,Servicio de Salud Tarapacá,177,268,445,0.6
+2020,2,Servicio de Salud Valparaíso San Antonio,566,437,1003,0.44
+2020,2,Servicio de Salud Viña del Mar Quillota,1065,727,1792,0.41
+2020,2,Servicio de Salud Ñuble,544,279,823,0.34
+2020,3,Servicio de Salud Aconcagua,203,182,385,0.47
+2020,3,Servicio de Salud Antofagasta,365,251,616,0.41
+2020,3,Servicio de Salud Araucanía Norte,208,224,432,0.52
+2020,3,Servicio de Salud Araucanía Sur,469,454,923,0.49
+2020,3,Servicio de Salud Arauco,146,164,310,0.53
+2020,3,Servicio de Salud Arica y Parinacota,134,200,334,0.6
+2020,3,Servicio de Salud Atacama,117,114,231,0.49
+2020,3,Servicio de Salud Aysén,92,53,145,0.37
+2020,3,Servicio de Salud Biobío,250,279,529,0.53
+2020,3,Servicio de Salud Chiloé,87,108,195,0.55
+2020,3,Servicio de Salud Concepción,436,407,843,0.48
+2020,3,Servicio de Salud Coquimbo,467,375,842,0.45
+2020,3,Servicio de Salud Del Libertador B.O'Higgins,464,347,811,0.43
+2020,3,Servicio de Salud Del Maule,887,827,1714,0.48
+2020,3,Servicio de Salud Del Reloncaví,352,339,691,0.49
+2020,3,Servicio de Salud Los Rios,203,252,455,0.55
+2020,3,Servicio de Salud Magallanes,198,152,350,0.43
+2020,3,Servicio de Salud Metropolitano Central,796,576,1372,0.42
+2020,3,Servicio de Salud Metropolitano Norte,574,544,1118,0.49
+2020,3,Servicio de Salud Metropolitano Occidente,899,735,1634,0.45
+2020,3,Servicio de Salud Metropolitano Oriente,303,314,617,0.51
+2020,3,Servicio de Salud Metropolitano Sur,1030,1065,2095,0.51
+2020,3,Servicio de Salud Metropolitano Sur Oriente,929,933,1862,0.5
+2020,3,Servicio de Salud Osorno,187,251,438,0.57
+2020,3,Servicio de Salud Talcahuano,322,253,575,0.44
+2020,3,Servicio de Salud Tarapacá,141,267,408,0.65
+2020,3,Servicio de Salud Valparaíso San Antonio,383,378,761,0.5
+2020,3,Servicio de Salud Viña del Mar Quillota,782,762,1544,0.49
+2020,3,Servicio de Salud Ñuble,307,248,555,0.45
+2020,4,Servicio de Salud Aconcagua,216,199,415,0.48
+2020,4,Servicio de Salud Antofagasta,309,268,577,0.46
+2020,4,Servicio de Salud Araucanía Norte,158,208,366,0.57
+2020,4,Servicio de Salud Araucanía Sur,459,432,891,0.48
+2020,4,Servicio de Salud Arauco,140,172,312,0.55
+2020,4,Servicio de Salud Arica y Parinacota,97,223,320,0.7
+2020,4,Servicio de Salud Atacama,158,157,315,0.5
+2020,4,Servicio de Salud Aysén,132,90,222,0.41
+2020,4,Servicio de Salud Biobío,212,267,479,0.56
+2020,4,Servicio de Salud Chiloé,74,130,204,0.64
+2020,4,Servicio de Salud Concepción,348,492,840,0.59
+2020,4,Servicio de Salud Coquimbo,391,415,806,0.51
+2020,4,Servicio de Salud Del Libertador B.O'Higgins,436,393,829,0.47
+2020,4,Servicio de Salud Del Maule,1027,1288,2315,0.56
+2020,4,Servicio de Salud Del Reloncaví,285,310,595,0.52
+2020,4,Servicio de Salud Los Rios,223,249,472,0.53
+2020,4,Servicio de Salud Magallanes,251,193,444,0.43
+2020,4,Servicio de Salud Metropolitano Central,726,676,1402,0.48
+2020,4,Servicio de Salud Metropolitano Norte,492,536,1028,0.52
+2020,4,Servicio de Salud Metropolitano Occidente,748,758,1506,0.5
+2020,4,Servicio de Salud Metropolitano Oriente,294,339,633,0.54
+2020,4,Servicio de Salud Metropolitano Sur,955,1024,1979,0.52
+2020,4,Servicio de Salud Metropolitano Sur Oriente,812,951,1763,0.54
+2020,4,Servicio de Salud Osorno,173,249,422,0.59
+2020,4,Servicio de Salud Talcahuano,338,336,674,0.5
+2020,4,Servicio de Salud Tarapacá,119,260,379,0.69
+2020,4,Servicio de Salud Valparaíso San Antonio,363,520,883,0.59
+2020,4,Servicio de Salud Viña del Mar Quillota,741,853,1594,0.54
+2020,4,Servicio de Salud Ñuble,258,333,591,0.56
+2020,5,Servicio de Salud Aconcagua,184,224,408,0.55
+2020,5,Servicio de Salud Antofagasta,258,251,509,0.49
+2020,5,Servicio de Salud Araucanía Norte,153,196,349,0.56
+2020,5,Servicio de Salud Araucanía Sur,339,467,806,0.58
+2020,5,Servicio de Salud Arauco,51,107,158,0.68
+2020,5,Servicio de Salud Arica y Parinacota,38,105,143,0.73
+2020,5,Servicio de Salud Atacama,65,106,171,0.62
+2020,5,Servicio de Salud Aysén,96,96,192,0.5
+2020,5,Servicio de Salud Biobío,120,184,304,0.61
+2020,5,Servicio de Salud Chiloé,61,114,175,0.65
+2020,5,Servicio de Salud Concepción,349,494,843,0.59
+2020,5,Servicio de Salud Coquimbo,302,352,654,0.54
+2020,5,Servicio de Salud Del Libertador B.O'Higgins,334,398,732,0.54
+2020,5,Servicio de Salud Del Maule,833,977,1810,0.54
+2020,5,Servicio de Salud Del Reloncaví,179,298,477,0.62
+2020,5,Servicio de Salud Los Rios,183,240,423,0.57
+2020,5,Servicio de Salud Magallanes,281,150,431,0.35
+2020,5,Servicio de Salud Metropolitano Central,690,682,1372,0.5
+2020,5,Servicio de Salud Metropolitano Norte,388,560,948,0.59
+2020,5,Servicio de Salud Metropolitano Occidente,690,759,1449,0.52
+2020,5,Servicio de Salud Metropolitano Oriente,319,342,661,0.52
+2020,5,Servicio de Salud Metropolitano Sur,946,1042,1988,0.52
+2020,5,Servicio de Salud Metropolitano Sur Oriente,736,905,1641,0.55
+2020,5,Servicio de Salud Osorno,165,207,372,0.56
+2020,5,Servicio de Salud Talcahuano,265,369,634,0.58
+2020,5,Servicio de Salud Tarapacá,107,261,368,0.71
+2020,5,Servicio de Salud Valparaíso San Antonio,394,517,911,0.57
+2020,5,Servicio de Salud Viña del Mar Quillota,589,806,1395,0.58
+2020,5,Servicio de Salud Ñuble,210,327,537,0.61
+2020,6,Servicio de Salud Aconcagua,238,285,523,0.54
+2020,6,Servicio de Salud Antofagasta,313,461,774,0.6
+2020,6,Servicio de Salud Araucanía Norte,220,396,616,0.64
+2020,6,Servicio de Salud Araucanía Sur,439,762,1201,0.63
+2020,6,Servicio de Salud Arauco,132,274,406,0.67
+2020,6,Servicio de Salud Arica y Parinacota,225,659,884,0.75
+2020,6,Servicio de Salud Atacama,183,268,451,0.59
+2020,6,Servicio de Salud Aysén,60,94,154,0.61
+2020,6,Servicio de Salud Biobío,464,1160,1624,0.71
+2020,6,Servicio de Salud Chiloé,130,223,353,0.63
+2020,6,Servicio de Salud Concepción,429,802,1231,0.65
+2020,6,Servicio de Salud Coquimbo,498,734,1232,0.6
+2020,6,Servicio de Salud Del Libertador B.O'Higgins,758,1020,1778,0.57
+2020,6,Servicio de Salud Del Maule,1167,2294,3461,0.66
+2020,6,Servicio de Salud Del Reloncaví,378,500,878,0.57
+2020,6,Servicio de Salud Los Rios,241,401,642,0.62
+2020,6,Servicio de Salud Magallanes,184,130,314,0.41
+2020,6,Servicio de Salud Metropolitano Central,731,929,1660,0.56
+2020,6,Servicio de Salud Metropolitano Norte,541,931,1472,0.63
+2020,6,Servicio de Salud Metropolitano Occidente,931,1306,2237,0.58
+2020,6,Servicio de Salud Metropolitano Oriente,866,965,1831,0.53
+2020,6,Servicio de Salud Metropolitano Sur,1806,1826,3632,0.5
+2020,6,Servicio de Salud Metropolitano Sur Oriente,961,1423,2384,0.6
+2020,6,Servicio de Salud Osorno,276,342,618,0.55
+2020,6,Servicio de Salud Talcahuano,250,331,581,0.57
+2020,6,Servicio de Salud Tarapacá,141,391,532,0.73
+2020,6,Servicio de Salud Valparaíso San Antonio,689,1013,1702,0.6
+2020,6,Servicio de Salud Viña del Mar Quillota,729,1087,1816,0.6
+2020,6,Servicio de Salud Ñuble,413,610,1023,0.6
+2020,7,Servicio de Salud Aconcagua,8,5,13,0.38
+2020,7,Servicio de Salud Antofagasta,34,15,49,0.31
+2020,7,Servicio de Salud Araucanía Norte,11,52,63,0.83
+2020,7,Servicio de Salud Araucanía Sur,39,8,47,0.17
+2020,7,Servicio de Salud Arauco,2,8,10,0.8
+2020,7,Servicio de Salud Arica y Parinacota,3,12,15,0.8
+2020,7,Servicio de Salud Atacama,19,23,42,0.55
+2020,7,Servicio de Salud Aysén,6,0,6,0
+2020,7,Servicio de Salud Biobío,2,6,8,0.75
+2020,7,Servicio de Salud Chiloé,4,13,17,0.76
+2020,7,Servicio de Salud Concepción,76,24,100,0.24
+2020,7,Servicio de Salud Coquimbo,132,67,199,0.34
+2020,7,Servicio de Salud Del Libertador B.O'Higgins,9,2,11,0.18
+2020,7,Servicio de Salud Del Maule,83,80,163,0.49
+2020,7,Servicio de Salud Del Reloncaví,53,32,85,0.38
+2020,7,Servicio de Salud Los Rios,11,16,27,0.59
+2020,7,Servicio de Salud Magallanes,7,3,10,0.3
+2020,7,Servicio de Salud Metropolitano Central,28,46,74,0.62
+2020,7,Servicio de Salud Metropolitano Norte,1,0,1,0
+2020,7,Servicio de Salud Metropolitano Occidente,89,107,196,0.55
+2020,7,Servicio de Salud Metropolitano Oriente,18,15,33,0.45
+2020,7,Servicio de Salud Metropolitano Sur,23,15,38,0.39
+2020,7,Servicio de Salud Metropolitano Sur Oriente,190,160,350,0.46
+2020,7,Servicio de Salud Osorno,17,19,36,0.53
+2020,7,Servicio de Salud Talcahuano,16,7,23,0.3
+2020,7,Servicio de Salud Tarapacá,24,31,55,0.56
+2020,7,Servicio de Salud Valparaíso San Antonio,12,17,29,0.59
+2020,7,Servicio de Salud Viña del Mar Quillota,71,19,90,0.21
+2020,7,Servicio de Salud Ñuble,20,11,31,0.35
+2021,0,Servicio de Salud Aconcagua,1266,193,1459,0.13
+2021,0,Servicio de Salud Antofagasta,1535,534,2069,0.26
+2021,0,Servicio de Salud Araucanía Norte,628,346,974,0.36
+2021,0,Servicio de Salud Araucanía Sur,2864,564,3428,0.16
+2021,0,Servicio de Salud Arauco,609,117,726,0.16
+2021,0,Servicio de Salud Arica y Parinacota,644,575,1219,0.47
+2021,0,Servicio de Salud Atacama,1146,195,1341,0.15
+2021,0,Servicio de Salud Aysén,165,26,191,0.14
+2021,0,Servicio de Salud Biobío,1889,173,2062,0.08
+2021,0,Servicio de Salud Chiloé,737,105,842,0.12
+2021,0,Servicio de Salud Concepción,1689,299,1988,0.15
+2021,0,Servicio de Salud Coquimbo,2759,559,3318,0.17
+2021,0,Servicio de Salud Del Libertador B.O'Higgins,2402,887,3289,0.27
+2021,0,Servicio de Salud Del Maule,3592,793,4385,0.18
+2021,0,Servicio de Salud Del Reloncaví,1420,196,1616,0.12
+2021,0,Servicio de Salud Los Rios,1034,192,1226,0.16
+2021,0,Servicio de Salud Magallanes,366,53,419,0.13
+2021,0,Servicio de Salud Metropolitano Central,1197,493,1690,0.29
+2021,0,Servicio de Salud Metropolitano Norte,3182,741,3923,0.19
+2021,0,Servicio de Salud Metropolitano Occidente,3349,1152,4501,0.26
+2021,0,Servicio de Salud Metropolitano Oriente,1072,342,1414,0.24
+2021,0,Servicio de Salud Metropolitano Sur,3344,890,4234,0.21
+2021,0,Servicio de Salud Metropolitano Sur Oriente,2702,841,3543,0.24
+2021,0,Servicio de Salud Osorno,855,266,1121,0.24
+2021,0,Servicio de Salud Talcahuano,820,98,918,0.11
+2021,0,Servicio de Salud Tarapacá,998,220,1218,0.18
+2021,0,Servicio de Salud Valparaíso San Antonio,1535,401,1936,0.21
+2021,0,Servicio de Salud Viña del Mar Quillota,2588,727,3315,0.22
+2021,0,Servicio de Salud Ñuble,1985,256,2241,0.11
+2021,1,Servicio de Salud Aconcagua,558,345,903,0.38
+2021,1,Servicio de Salud Antofagasta,1265,836,2101,0.4
+2021,1,Servicio de Salud Araucanía Norte,455,415,870,0.48
+2021,1,Servicio de Salud Araucanía Sur,2236,995,3231,0.31
+2021,1,Servicio de Salud Arauco,503,276,779,0.35
+2021,1,Servicio de Salud Arica y Parinacota,708,763,1471,0.52
+2021,1,Servicio de Salud Atacama,704,229,933,0.25
+2021,1,Servicio de Salud Aysén,136,74,210,0.35
+2021,1,Servicio de Salud Biobío,1278,594,1872,0.32
+2021,1,Servicio de Salud Chiloé,603,243,846,0.29
+2021,1,Servicio de Salud Concepción,1316,547,1863,0.29
+2021,1,Servicio de Salud Coquimbo,1930,849,2779,0.31
+2021,1,Servicio de Salud Del Libertador B.O'Higgins,2296,1158,3454,0.34
+2021,1,Servicio de Salud Del Maule,2677,1423,4100,0.35
+2021,1,Servicio de Salud Del Reloncaví,1050,544,1594,0.34
+2021,1,Servicio de Salud Los Rios,736,464,1200,0.39
+2021,1,Servicio de Salud Magallanes,264,73,337,0.22
+2021,1,Servicio de Salud Metropolitano Central,1069,703,1772,0.4
+2021,1,Servicio de Salud Metropolitano Norte,2442,1415,3857,0.37
+2021,1,Servicio de Salud Metropolitano Occidente,2139,1682,3821,0.44
+2021,1,Servicio de Salud Metropolitano Oriente,1071,545,1616,0.34
+2021,1,Servicio de Salud Metropolitano Sur,2850,1685,4535,0.37
+2021,1,Servicio de Salud Metropolitano Sur Oriente,1831,854,2685,0.32
+2021,1,Servicio de Salud Osorno,504,302,806,0.37
+2021,1,Servicio de Salud Talcahuano,754,354,1108,0.32
+2021,1,Servicio de Salud Tarapacá,696,454,1150,0.39
+2021,1,Servicio de Salud Valparaíso San Antonio,988,474,1462,0.32
+2021,1,Servicio de Salud Viña del Mar Quillota,1785,1056,2841,0.37
+2021,1,Servicio de Salud Ñuble,1324,428,1752,0.24
+2021,2,Servicio de Salud Aconcagua,392,379,771,0.49
+2021,2,Servicio de Salud Antofagasta,687,872,1559,0.56
+2021,2,Servicio de Salud Araucanía Norte,408,522,930,0.56
+2021,2,Servicio de Salud Araucanía Sur,1756,1328,3084,0.43
+2021,2,Servicio de Salud Arauco,420,327,747,0.44
+2021,2,Servicio de Salud Arica y Parinacota,527,678,1205,0.56
+2021,2,Servicio de Salud Atacama,583,324,907,0.36
+2021,2,Servicio de Salud Aysén,142,118,260,0.45
+2021,2,Servicio de Salud Biobío,1002,747,1749,0.43
+2021,2,Servicio de Salud Chiloé,475,402,877,0.46
+2021,2,Servicio de Salud Concepción,1155,646,1801,0.36
+2021,2,Servicio de Salud Coquimbo,1385,890,2275,0.39
+2021,2,Servicio de Salud Del Libertador B.O'Higgins,1828,1241,3069,0.4
+2021,2,Servicio de Salud Del Maule,2566,2012,4578,0.44
+2021,2,Servicio de Salud Del Reloncaví,731,709,1440,0.49
+2021,2,Servicio de Salud Los Rios,597,556,1153,0.48
+2021,2,Servicio de Salud Magallanes,171,91,262,0.35
+2021,2,Servicio de Salud Metropolitano Central,382,430,812,0.53
+2021,2,Servicio de Salud Metropolitano Norte,1870,1485,3355,0.44
+2021,2,Servicio de Salud Metropolitano Occidente,1689,1791,3480,0.51
+2021,2,Servicio de Salud Metropolitano Oriente,909,688,1597,0.43
+2021,2,Servicio de Salud Metropolitano Sur,1923,1460,3383,0.43
+2021,2,Servicio de Salud Metropolitano Sur Oriente,1103,773,1876,0.41
+2021,2,Servicio de Salud Osorno,552,444,996,0.45
+2021,2,Servicio de Salud Talcahuano,620,407,1027,0.4
+2021,2,Servicio de Salud Tarapacá,548,525,1073,0.49
+2021,2,Servicio de Salud Valparaíso San Antonio,915,559,1474,0.38
+2021,2,Servicio de Salud Viña del Mar Quillota,1347,1192,2539,0.47
+2021,2,Servicio de Salud Ñuble,998,585,1583,0.37
+2021,3,Servicio de Salud Aconcagua,386,445,831,0.54
+2021,3,Servicio de Salud Antofagasta,560,921,1481,0.62
+2021,3,Servicio de Salud Araucanía Norte,234,414,648,0.64
+2021,3,Servicio de Salud Araucanía Sur,1155,1349,2504,0.54
+2021,3,Servicio de Salud Arauco,204,299,503,0.59
+2021,3,Servicio de Salud Arica y Parinacota,422,770,1192,0.65
+2021,3,Servicio de Salud Atacama,330,331,661,0.5
+2021,3,Servicio de Salud Aysén,137,153,290,0.53
+2021,3,Servicio de Salud Biobío,641,788,1429,0.55
+2021,3,Servicio de Salud Chiloé,381,389,770,0.51
+2021,3,Servicio de Salud Concepción,664,633,1297,0.49
+2021,3,Servicio de Salud Coquimbo,987,923,1910,0.48
+2021,3,Servicio de Salud Del Libertador B.O'Higgins,1412,1308,2720,0.48
+2021,3,Servicio de Salud Del Maule,2230,2237,4467,0.5
+2021,3,Servicio de Salud Del Reloncaví,530,750,1280,0.59
+2021,3,Servicio de Salud Los Rios,529,675,1204,0.56
+2021,3,Servicio de Salud Magallanes,131,135,266,0.51
+2021,3,Servicio de Salud Metropolitano Central,567,693,1260,0.55
+2021,3,Servicio de Salud Metropolitano Norte,1340,1499,2839,0.53
+2021,3,Servicio de Salud Metropolitano Occidente,1349,1721,3070,0.56
+2021,3,Servicio de Salud Metropolitano Oriente,484,638,1122,0.57
+2021,3,Servicio de Salud Metropolitano Sur,1607,1821,3428,0.53
+2021,3,Servicio de Salud Metropolitano Sur Oriente,856,788,1644,0.48
+2021,3,Servicio de Salud Osorno,319,417,736,0.57
+2021,3,Servicio de Salud Talcahuano,521,424,945,0.45
+2021,3,Servicio de Salud Tarapacá,296,629,925,0.68
+2021,3,Servicio de Salud Valparaíso San Antonio,497,543,1040,0.52
+2021,3,Servicio de Salud Viña del Mar Quillota,1053,1316,2369,0.56
+2021,3,Servicio de Salud Ñuble,641,627,1268,0.49
+2021,4,Servicio de Salud Aconcagua,270,432,702,0.62
+2021,4,Servicio de Salud Antofagasta,427,997,1424,0.7
+2021,4,Servicio de Salud Araucanía Norte,174,452,626,0.72
+2021,4,Servicio de Salud Araucanía Sur,990,1440,2430,0.59
+2021,4,Servicio de Salud Arauco,102,247,349,0.71
+2021,4,Servicio de Salud Arica y Parinacota,327,763,1090,0.7
+2021,4,Servicio de Salud Atacama,325,474,799,0.59
+2021,4,Servicio de Salud Aysén,104,152,256,0.59
+2021,4,Servicio de Salud Biobío,495,814,1309,0.62
+2021,4,Servicio de Salud Chiloé,301,443,744,0.6
+2021,4,Servicio de Salud Concepción,483,723,1206,0.6
+2021,4,Servicio de Salud Coquimbo,711,1017,1728,0.59
+2021,4,Servicio de Salud Del Libertador B.O'Higgins,1178,1382,2560,0.54
+2021,4,Servicio de Salud Del Maule,1975,2690,4665,0.58
+2021,4,Servicio de Salud Del Reloncaví,426,795,1221,0.65
+2021,4,Servicio de Salud Los Rios,491,824,1315,0.63
+2021,4,Servicio de Salud Magallanes,124,147,271,0.54
+2021,4,Servicio de Salud Metropolitano Central,641,607,1248,0.49
+2021,4,Servicio de Salud Metropolitano Norte,923,1481,2404,0.62
+2021,4,Servicio de Salud Metropolitano Occidente,1005,1694,2699,0.63
+2021,4,Servicio de Salud Metropolitano Oriente,402,766,1168,0.66
+2021,4,Servicio de Salud Metropolitano Sur,999,1868,2867,0.65
+2021,4,Servicio de Salud Metropolitano Sur Oriente,785,957,1742,0.55
+2021,4,Servicio de Salud Osorno,244,497,741,0.67
+2021,4,Servicio de Salud Talcahuano,399,448,847,0.53
+2021,4,Servicio de Salud Tarapacá,208,668,876,0.76
+2021,4,Servicio de Salud Valparaíso San Antonio,427,682,1109,0.61
+2021,4,Servicio de Salud Viña del Mar Quillota,791,1351,2142,0.63
+2021,4,Servicio de Salud Ñuble,456,829,1285,0.65
+2021,5,Servicio de Salud Aconcagua,289,523,812,0.64
+2021,5,Servicio de Salud Antofagasta,392,999,1391,0.72
+2021,5,Servicio de Salud Araucanía Norte,165,454,619,0.73
+2021,5,Servicio de Salud Araucanía Sur,831,1454,2285,0.64
+2021,5,Servicio de Salud Arauco,78,239,317,0.75
+2021,5,Servicio de Salud Arica y Parinacota,177,573,750,0.76
+2021,5,Servicio de Salud Atacama,231,399,630,0.63
+2021,5,Servicio de Salud Aysén,114,150,264,0.57
+2021,5,Servicio de Salud Biobío,339,786,1125,0.7
+2021,5,Servicio de Salud Chiloé,264,487,751,0.65
+2021,5,Servicio de Salud Concepción,386,754,1140,0.66
+2021,5,Servicio de Salud Coquimbo,629,1129,1758,0.64
+2021,5,Servicio de Salud Del Libertador B.O'Higgins,994,1362,2356,0.58
+2021,5,Servicio de Salud Del Maule,1828,2809,4637,0.61
+2021,5,Servicio de Salud Del Reloncaví,372,756,1128,0.67
+2021,5,Servicio de Salud Los Rios,526,923,1449,0.64
+2021,5,Servicio de Salud Magallanes,103,155,258,0.6
+2021,5,Servicio de Salud Metropolitano Central,231,521,752,0.69
+2021,5,Servicio de Salud Metropolitano Norte,734,1380,2114,0.65
+2021,5,Servicio de Salud Metropolitano Occidente,982,2013,2995,0.67
+2021,5,Servicio de Salud Metropolitano Oriente,343,772,1115,0.69
+2021,5,Servicio de Salud Metropolitano Sur,998,2036,3034,0.67
+2021,5,Servicio de Salud Metropolitano Sur Oriente,613,1041,1654,0.63
+2021,5,Servicio de Salud Osorno,218,492,710,0.69
+2021,5,Servicio de Salud Talcahuano,300,463,763,0.61
+2021,5,Servicio de Salud Tarapacá,234,726,960,0.76
+2021,5,Servicio de Salud Valparaíso San Antonio,427,744,1171,0.64
+2021,5,Servicio de Salud Viña del Mar Quillota,748,1564,2312,0.68
+2021,5,Servicio de Salud Ñuble,427,841,1268,0.66
+2021,6,Servicio de Salud Aconcagua,599,505,1104,0.46
+2021,6,Servicio de Salud Antofagasta,526,1231,1757,0.7
+2021,6,Servicio de Salud Araucanía Norte,276,702,978,0.72
+2021,6,Servicio de Salud Araucanía Sur,1508,2333,3841,0.61
+2021,6,Servicio de Salud Arauco,394,519,913,0.57
+2021,6,Servicio de Salud Arica y Parinacota,572,1590,2162,0.74
+2021,6,Servicio de Salud Atacama,479,577,1056,0.55
+2021,6,Servicio de Salud Aysén,67,133,200,0.66
+2021,6,Servicio de Salud Biobío,734,1983,2717,0.73
+2021,6,Servicio de Salud Chiloé,352,747,1099,0.68
+2021,6,Servicio de Salud Concepción,572,1695,2267,0.75
+2021,6,Servicio de Salud Coquimbo,1234,2101,3335,0.63
+2021,6,Servicio de Salud Del Libertador B.O'Higgins,1477,2395,3872,0.62
+2021,6,Servicio de Salud Del Maule,1887,3012,4899,0.61
+2021,6,Servicio de Salud Del Reloncaví,622,1207,1829,0.66
+2021,6,Servicio de Salud Los Rios,767,1264,2031,0.62
+2021,6,Servicio de Salud Magallanes,253,289,542,0.53
+2021,6,Servicio de Salud Metropolitano Central,735,1143,1878,0.61
+2021,6,Servicio de Salud Metropolitano Norte,962,1967,2929,0.67
+2021,6,Servicio de Salud Metropolitano Occidente,2045,2697,4742,0.57
+2021,6,Servicio de Salud Metropolitano Oriente,791,1421,2212,0.64
+2021,6,Servicio de Salud Metropolitano Sur,1449,2872,4321,0.66
+2021,6,Servicio de Salud Metropolitano Sur Oriente,1403,1823,3226,0.57
+2021,6,Servicio de Salud Osorno,445,716,1161,0.62
+2021,6,Servicio de Salud Talcahuano,405,754,1159,0.65
+2021,6,Servicio de Salud Tarapacá,304,983,1287,0.76
+2021,6,Servicio de Salud Valparaíso San Antonio,644,1240,1884,0.66
+2021,6,Servicio de Salud Viña del Mar Quillota,920,1897,2817,0.67
+2021,6,Servicio de Salud Ñuble,1043,1598,2641,0.61
+2021,7,Servicio de Salud Aconcagua,378,319,697,0.46
+2021,7,Servicio de Salud Antofagasta,233,831,1064,0.78
+2021,7,Servicio de Salud Araucanía Norte,100,406,506,0.8
+2021,7,Servicio de Salud Araucanía Sur,713,1342,2055,0.65
+2021,7,Servicio de Salud Arauco,185,268,453,0.59
+2021,7,Servicio de Salud Arica y Parinacota,191,881,1072,0.82
+2021,7,Servicio de Salud Atacama,267,282,549,0.51
+2021,7,Servicio de Salud Aysén,28,113,141,0.8
+2021,7,Servicio de Salud Biobío,324,860,1184,0.73
+2021,7,Servicio de Salud Chiloé,115,325,440,0.74
+2021,7,Servicio de Salud Concepción,251,745,996,0.75
+2021,7,Servicio de Salud Coquimbo,529,1124,1653,0.68
+2021,7,Servicio de Salud Del Libertador B.O'Higgins,471,1139,1610,0.71
+2021,7,Servicio de Salud Del Maule,949,1882,2831,0.66
+2021,7,Servicio de Salud Del Reloncaví,215,615,830,0.74
+2021,7,Servicio de Salud Los Rios,279,661,940,0.7
+2021,7,Servicio de Salud Magallanes,102,196,298,0.66
+2021,7,Servicio de Salud Metropolitano Central,355,408,763,0.53
+2021,7,Servicio de Salud Metropolitano Norte,459,967,1426,0.68
+2021,7,Servicio de Salud Metropolitano Occidente,1009,1326,2335,0.57
+2021,7,Servicio de Salud Metropolitano Oriente,420,678,1098,0.62
+2021,7,Servicio de Salud Metropolitano Sur,622,1789,2411,0.74
+2021,7,Servicio de Salud Metropolitano Sur Oriente,678,870,1548,0.56
+2021,7,Servicio de Salud Osorno,306,467,773,0.6
+2021,7,Servicio de Salud Talcahuano,125,352,477,0.74
+2021,7,Servicio de Salud Tarapacá,134,693,827,0.84
+2021,7,Servicio de Salud Valparaíso San Antonio,241,786,1027,0.77
+2021,7,Servicio de Salud Viña del Mar Quillota,492,1430,1922,0.74
+2021,7,Servicio de Salud Ñuble,515,813,1328,0.61
+2021,8,Servicio de Salud Aconcagua,374,264,638,0.41
+2021,8,Servicio de Salud Antofagasta,232,778,1010,0.77
+2021,8,Servicio de Salud Araucanía Norte,103,349,452,0.77
+2021,8,Servicio de Salud Araucanía Sur,660,1237,1897,0.65
+2021,8,Servicio de Salud Arauco,168,236,404,0.58
+2021,8,Servicio de Salud Arica y Parinacota,175,995,1170,0.85
+2021,8,Servicio de Salud Atacama,247,258,505,0.51
+2021,8,Servicio de Salud Aysén,42,99,141,0.7
+2021,8,Servicio de Salud Biobío,325,847,1172,0.72
+2021,8,Servicio de Salud Chiloé,95,356,451,0.79
+2021,8,Servicio de Salud Concepción,200,771,971,0.79
+2021,8,Servicio de Salud Coquimbo,491,1159,1650,0.7
+2021,8,Servicio de Salud Del Libertador B.O'Higgins,373,1068,1441,0.74
+2021,8,Servicio de Salud Del Maule,814,1979,2793,0.71
+2021,8,Servicio de Salud Del Reloncaví,272,719,991,0.73
+2021,8,Servicio de Salud Los Rios,264,683,947,0.72
+2021,8,Servicio de Salud Magallanes,85,184,269,0.68
+2021,8,Servicio de Salud Metropolitano Central,297,422,719,0.59
+2021,8,Servicio de Salud Metropolitano Norte,472,1096,1568,0.7
+2021,8,Servicio de Salud Metropolitano Occidente,943,1245,2188,0.57
+2021,8,Servicio de Salud Metropolitano Oriente,379,657,1036,0.63
+2021,8,Servicio de Salud Metropolitano Sur,655,1770,2425,0.73
+2021,8,Servicio de Salud Metropolitano Sur Oriente,507,840,1347,0.62
+2021,8,Servicio de Salud Osorno,271,522,793,0.66
+2021,8,Servicio de Salud Talcahuano,131,309,440,0.7
+2021,8,Servicio de Salud Tarapacá,126,617,743,0.83
+2021,8,Servicio de Salud Valparaíso San Antonio,262,817,1079,0.76
+2021,8,Servicio de Salud Viña del Mar Quillota,457,1542,1999,0.77
+2021,8,Servicio de Salud Ñuble,376,801,1177,0.68
+2021,9,Servicio de Salud Aconcagua,353,277,630,0.44
+2021,9,Servicio de Salud Antofagasta,201,720,921,0.78
+2021,9,Servicio de Salud Araucanía Norte,101,328,429,0.76
+2021,9,Servicio de Salud Araucanía Sur,560,1018,1578,0.65
+2021,9,Servicio de Salud Arauco,131,212,343,0.62
+2021,9,Servicio de Salud Arica y Parinacota,193,974,1167,0.83
+2021,9,Servicio de Salud Atacama,197,188,385,0.49
+2021,9,Servicio de Salud Aysén,23,72,95,0.76
+2021,9,Servicio de Salud Biobío,264,705,969,0.73
+2021,9,Servicio de Salud Chiloé,174,407,581,0.7
+2021,9,Servicio de Salud Concepción,209,687,896,0.77
+2021,9,Servicio de Salud Coquimbo,397,918,1315,0.7
+2021,9,Servicio de Salud Del Libertador B.O'Higgins,345,943,1288,0.73
+2021,9,Servicio de Salud Del Maule,666,1576,2242,0.7
+2021,9,Servicio de Salud Del Reloncaví,322,660,982,0.67
+2021,9,Servicio de Salud Los Rios,268,569,837,0.68
+2021,9,Servicio de Salud Magallanes,79,159,238,0.67
+2021,9,Servicio de Salud Metropolitano Central,306,352,658,0.53
+2021,9,Servicio de Salud Metropolitano Norte,296,619,915,0.68
+2021,9,Servicio de Salud Metropolitano Occidente,777,1078,1855,0.58
+2021,9,Servicio de Salud Metropolitano Oriente,360,620,980,0.63
+2021,9,Servicio de Salud Metropolitano Sur,456,1541,1997,0.77
+2021,9,Servicio de Salud Metropolitano Sur Oriente,354,599,953,0.63
+2021,9,Servicio de Salud Osorno,287,452,739,0.61
+2021,9,Servicio de Salud Talcahuano,142,287,429,0.67
+2021,9,Servicio de Salud Tarapacá,86,574,660,0.87
+2021,9,Servicio de Salud Valparaíso San Antonio,174,656,830,0.79
+2021,9,Servicio de Salud Viña del Mar Quillota,332,1243,1575,0.79
+2021,9,Servicio de Salud Ñuble,346,680,1026,0.66
+2022,0,Servicio de Salud Aconcagua,1688,154,1842,0.08
+2022,0,Servicio de Salud Antofagasta,2309,416,2725,0.15
+2022,0,Servicio de Salud Araucanía Norte,661,411,1072,0.38
+2022,0,Servicio de Salud Araucanía Sur,4191,452,4643,0.1
+2022,0,Servicio de Salud Arauco,1021,98,1119,0.09
+2022,0,Servicio de Salud Arica y Parinacota,626,522,1148,0.45
+2022,0,Servicio de Salud Atacama,1303,135,1438,0.09
+2022,0,Servicio de Salud Aysén,347,24,371,0.06
+2022,0,Servicio de Salud Biobío,2214,225,2439,0.09
+2022,0,Servicio de Salud Chiloé,941,85,1026,0.08
+2022,0,Servicio de Salud Concepción,1764,598,2362,0.25
+2022,0,Servicio de Salud Coquimbo,3534,717,4251,0.17
+2022,0,Servicio de Salud Del Libertador B.O'Higgins,3543,705,4248,0.17
+2022,0,Servicio de Salud Del Maule,5524,1101,6625,0.17
+2022,0,Servicio de Salud Del Reloncaví,2167,170,2337,0.07
+2022,0,Servicio de Salud Los Rios,1407,156,1563,0.1
+2022,0,Servicio de Salud Magallanes,518,44,562,0.08
+2022,0,Servicio de Salud Metropolitano Central,2359,745,3104,0.24
+2022,0,Servicio de Salud Metropolitano Norte,4158,914,5072,0.18
+2022,0,Servicio de Salud Metropolitano Occidente,5044,1048,6092,0.17
+2022,0,Servicio de Salud Metropolitano Oriente,2007,348,2355,0.15
+2022,0,Servicio de Salud Metropolitano Sur,5185,626,5811,0.11
+2022,0,Servicio de Salud Metropolitano Sur Oriente,4082,1446,5528,0.26
+2022,0,Servicio de Salud Osorno,1227,134,1361,0.1
+2022,0,Servicio de Salud Talcahuano,1395,134,1529,0.09
+2022,0,Servicio de Salud Tarapacá,1591,229,1820,0.13
+2022,0,Servicio de Salud Valparaíso San Antonio,2056,529,2585,0.2
+2022,0,Servicio de Salud Viña del Mar Quillota,3554,716,4270,0.17
+2022,0,Servicio de Salud Ñuble,2385,213,2598,0.08
+2022,1,Servicio de Salud Aconcagua,811,340,1151,0.3
+2022,1,Servicio de Salud Antofagasta,1689,986,2675,0.37
+2022,1,Servicio de Salud Araucanía Norte,434,443,877,0.51
+2022,1,Servicio de Salud Araucanía Sur,2594,995,3589,0.28
+2022,1,Servicio de Salud Arauco,680,226,906,0.25
+2022,1,Servicio de Salud Arica y Parinacota,710,663,1373,0.48
+2022,1,Servicio de Salud Atacama,789,235,1024,0.23
+2022,1,Servicio de Salud Aysén,331,104,435,0.24
+2022,1,Servicio de Salud Biobío,1168,527,1695,0.31
+2022,1,Servicio de Salud Chiloé,782,225,1007,0.22
+2022,1,Servicio de Salud Concepción,1305,662,1967,0.34
+2022,1,Servicio de Salud Coquimbo,2190,898,3088,0.29
+2022,1,Servicio de Salud Del Libertador B.O'Higgins,2819,1200,4019,0.3
+2022,1,Servicio de Salud Del Maule,3904,1735,5639,0.31
+2022,1,Servicio de Salud Del Reloncaví,1463,484,1947,0.25
+2022,1,Servicio de Salud Los Rios,930,515,1445,0.36
+2022,1,Servicio de Salud Magallanes,413,87,500,0.17
+2022,1,Servicio de Salud Metropolitano Central,1365,1019,2384,0.43
+2022,1,Servicio de Salud Metropolitano Norte,2695,1481,4176,0.35
+2022,1,Servicio de Salud Metropolitano Occidente,2818,1796,4614,0.39
+2022,1,Servicio de Salud Metropolitano Oriente,1296,628,1924,0.33
+2022,1,Servicio de Salud Metropolitano Sur,3484,1469,4953,0.3
+2022,1,Servicio de Salud Metropolitano Sur Oriente,2613,1196,3809,0.31
+2022,1,Servicio de Salud Osorno,659,240,899,0.27
+2022,1,Servicio de Salud Talcahuano,1123,407,1530,0.27
+2022,1,Servicio de Salud Tarapacá,868,498,1366,0.36
+2022,1,Servicio de Salud Valparaíso San Antonio,1257,700,1957,0.36
+2022,1,Servicio de Salud Viña del Mar Quillota,2110,1204,3314,0.36
+2022,1,Servicio de Salud Ñuble,1591,425,2016,0.21
+2022,2,Servicio de Salud Aconcagua,795,558,1353,0.41
+2022,2,Servicio de Salud Antofagasta,1102,1083,2185,0.5
+2022,2,Servicio de Salud Araucanía Norte,394,491,885,0.55
+2022,2,Servicio de Salud Araucanía Sur,2094,1477,3571,0.41
+2022,2,Servicio de Salud Arauco,557,391,948,0.41
+2022,2,Servicio de Salud Arica y Parinacota,533,709,1242,0.57
+2022,2,Servicio de Salud Atacama,623,340,963,0.35
+2022,2,Servicio de Salud Aysén,239,129,368,0.35
+2022,2,Servicio de Salud Biobío,1183,800,1983,0.4
+2022,2,Servicio de Salud Chiloé,703,424,1127,0.38
+2022,2,Servicio de Salud Concepción,1307,902,2209,0.41
+2022,2,Servicio de Salud Coquimbo,1892,1169,3061,0.38
+2022,2,Servicio de Salud Del Libertador B.O'Higgins,2400,1508,3908,0.39
+2022,2,Servicio de Salud Del Maule,3613,2441,6054,0.4
+2022,2,Servicio de Salud Del Reloncaví,1209,769,1978,0.39
+2022,2,Servicio de Salud Los Rios,926,662,1588,0.42
+2022,2,Servicio de Salud Magallanes,303,173,476,0.36
+2022,2,Servicio de Salud Metropolitano Central,1133,1099,2232,0.49
+2022,2,Servicio de Salud Metropolitano Norte,2391,1711,4102,0.42
+2022,2,Servicio de Salud Metropolitano Occidente,2347,2098,4445,0.47
+2022,2,Servicio de Salud Metropolitano Oriente,1119,860,1979,0.43
+2022,2,Servicio de Salud Metropolitano Sur,2834,1910,4744,0.4
+2022,2,Servicio de Salud Metropolitano Sur Oriente,2906,2037,4943,0.41
+2022,2,Servicio de Salud Osorno,621,395,1016,0.39
+2022,2,Servicio de Salud Talcahuano,1095,514,1609,0.32
+2022,2,Servicio de Salud Tarapacá,657,649,1306,0.5
+2022,2,Servicio de Salud Valparaíso San Antonio,1210,841,2051,0.41
+2022,2,Servicio de Salud Viña del Mar Quillota,1792,1548,3340,0.46
+2022,2,Servicio de Salud Ñuble,1560,654,2214,0.3
+2022,3,Servicio de Salud Aconcagua,645,570,1215,0.47
+2022,3,Servicio de Salud Antofagasta,900,1302,2202,0.59
+2022,3,Servicio de Salud Araucanía Norte,345,611,956,0.64
+2022,3,Servicio de Salud Araucanía Sur,1726,1943,3669,0.53
+2022,3,Servicio de Salud Arauco,301,366,667,0.55
+2022,3,Servicio de Salud Arica y Parinacota,447,765,1212,0.63
+2022,3,Servicio de Salud Atacama,457,410,867,0.47
+2022,3,Servicio de Salud Aysén,182,192,374,0.51
+2022,3,Servicio de Salud Biobío,744,947,1691,0.56
+2022,3,Servicio de Salud Chiloé,566,591,1157,0.51
+2022,3,Servicio de Salud Concepción,837,915,1752,0.52
+2022,3,Servicio de Salud Coquimbo,1452,1410,2862,0.49
+2022,3,Servicio de Salud Del Libertador B.O'Higgins,2180,1826,4006,0.46
+2022,3,Servicio de Salud Del Maule,3067,2966,6033,0.49
+2022,3,Servicio de Salud Del Reloncaví,1033,980,2013,0.49
+2022,3,Servicio de Salud Los Rios,808,773,1581,0.49
+2022,3,Servicio de Salud Magallanes,257,212,469,0.45
+2022,3,Servicio de Salud Metropolitano Central,978,1143,2121,0.54
+2022,3,Servicio de Salud Metropolitano Norte,1894,1913,3807,0.5
+2022,3,Servicio de Salud Metropolitano Occidente,2070,2329,4399,0.53
+2022,3,Servicio de Salud Metropolitano Oriente,841,969,1810,0.54
+2022,3,Servicio de Salud Metropolitano Sur,2697,2594,5291,0.49
+2022,3,Servicio de Salud Metropolitano Sur Oriente,2733,1913,4646,0.41
+2022,3,Servicio de Salud Osorno,470,518,988,0.52
+2022,3,Servicio de Salud Talcahuano,896,700,1596,0.44
+2022,3,Servicio de Salud Tarapacá,545,899,1444,0.62
+2022,3,Servicio de Salud Valparaíso San Antonio,1062,1039,2101,0.49
+2022,3,Servicio de Salud Viña del Mar Quillota,1620,1735,3355,0.52
+2022,3,Servicio de Salud Ñuble,992,876,1868,0.47
+2022,4,Servicio de Salud Aconcagua,536,655,1191,0.55
+2022,4,Servicio de Salud Antofagasta,722,1399,2121,0.66
+2022,4,Servicio de Salud Araucanía Norte,244,658,902,0.73
+2022,4,Servicio de Salud Araucanía Sur,1425,2083,3508,0.59
+2022,4,Servicio de Salud Arauco,233,423,656,0.64
+2022,4,Servicio de Salud Arica y Parinacota,434,821,1255,0.65
+2022,4,Servicio de Salud Atacama,388,526,914,0.58
+2022,4,Servicio de Salud Aysén,171,227,398,0.57
+2022,4,Servicio de Salud Biobío,619,1067,1686,0.63
+2022,4,Servicio de Salud Chiloé,447,613,1060,0.58
+2022,4,Servicio de Salud Concepción,577,1070,1647,0.65
+2022,4,Servicio de Salud Coquimbo,1131,1557,2688,0.58
+2022,4,Servicio de Salud Del Libertador B.O'Higgins,1877,1968,3845,0.51
+2022,4,Servicio de Salud Del Maule,2736,3530,6266,0.56
+2022,4,Servicio de Salud Del Reloncaví,780,1024,1804,0.57
+2022,4,Servicio de Salud Los Rios,818,943,1761,0.54
+2022,4,Servicio de Salud Magallanes,239,215,454,0.47
+2022,4,Servicio de Salud Metropolitano Central,875,1298,2173,0.6
+2022,4,Servicio de Salud Metropolitano Norte,1514,1977,3491,0.57
+2022,4,Servicio de Salud Metropolitano Occidente,1723,2509,4232,0.59
+2022,4,Servicio de Salud Metropolitano Oriente,731,1059,1790,0.59
+2022,4,Servicio de Salud Metropolitano Sur,1969,2913,4882,0.6
+2022,4,Servicio de Salud Metropolitano Sur Oriente,2502,2179,4681,0.47
+2022,4,Servicio de Salud Osorno,416,580,996,0.58
+2022,4,Servicio de Salud Talcahuano,765,807,1572,0.51
+2022,4,Servicio de Salud Tarapacá,437,965,1402,0.69
+2022,4,Servicio de Salud Valparaíso San Antonio,868,1259,2127,0.59
+2022,4,Servicio de Salud Viña del Mar Quillota,1529,2058,3587,0.57
+2022,4,Servicio de Salud Ñuble,895,1115,2010,0.55
+2022,5,Servicio de Salud Aconcagua,460,660,1120,0.59
+2022,5,Servicio de Salud Antofagasta,576,1456,2032,0.72
+2022,5,Servicio de Salud Araucanía Norte,240,591,831,0.71
+2022,5,Servicio de Salud Araucanía Sur,1147,2032,3179,0.64
+2022,5,Servicio de Salud Arauco,130,308,438,0.7
+2022,5,Servicio de Salud Arica y Parinacota,294,768,1062,0.72
+2022,5,Servicio de Salud Atacama,315,544,859,0.63
+2022,5,Servicio de Salud Aysén,174,221,395,0.56
+2022,5,Servicio de Salud Biobío,438,940,1378,0.68
+2022,5,Servicio de Salud Chiloé,421,650,1071,0.61
+2022,5,Servicio de Salud Concepción,531,1134,1665,0.68
+2022,5,Servicio de Salud Coquimbo,907,1482,2389,0.62
+2022,5,Servicio de Salud Del Libertador B.O'Higgins,1392,1951,3343,0.58
+2022,5,Servicio de Salud Del Maule,2381,3568,5949,0.6
+2022,5,Servicio de Salud Del Reloncaví,696,1002,1698,0.59
+2022,5,Servicio de Salud Los Rios,769,998,1767,0.56
+2022,5,Servicio de Salud Magallanes,187,260,447,0.58
+2022,5,Servicio de Salud Metropolitano Central,753,1295,2048,0.63
+2022,5,Servicio de Salud Metropolitano Norte,1232,1954,3186,0.61
+2022,5,Servicio de Salud Metropolitano Occidente,1445,2795,4240,0.66
+2022,5,Servicio de Salud Metropolitano Oriente,573,1218,1791,0.68
+2022,5,Servicio de Salud Metropolitano Sur,1632,3024,4656,0.65
+2022,5,Servicio de Salud Metropolitano Sur Oriente,2125,2278,4403,0.52
+2022,5,Servicio de Salud Osorno,327,527,854,0.62
+2022,5,Servicio de Salud Talcahuano,604,885,1489,0.59
+2022,5,Servicio de Salud Tarapacá,333,981,1314,0.75
+2022,5,Servicio de Salud Valparaíso San Antonio,707,1320,2027,0.65
+2022,5,Servicio de Salud Viña del Mar Quillota,1219,2178,3397,0.64
+2022,5,Servicio de Salud Ñuble,746,1052,1798,0.59
+2022,6,Servicio de Salud Aconcagua,643,699,1342,0.52
+2022,6,Servicio de Salud Antofagasta,766,1740,2506,0.69
+2022,6,Servicio de Salud Araucanía Norte,320,943,1263,0.75
+2022,6,Servicio de Salud Araucanía Sur,1729,2406,4135,0.58
+2022,6,Servicio de Salud Arauco,621,600,1221,0.49
+2022,6,Servicio de Salud Arica y Parinacota,639,1699,2338,0.73
+2022,6,Servicio de Salud Atacama,600,595,1195,0.5
+2022,6,Servicio de Salud Aysén,225,275,500,0.55
+2022,6,Servicio de Salud Biobío,925,2090,3015,0.69
+2022,6,Servicio de Salud Chiloé,356,658,1014,0.65
+2022,6,Servicio de Salud Concepción,721,1723,2444,0.7
+2022,6,Servicio de Salud Coquimbo,1638,2484,4122,0.6
+2022,6,Servicio de Salud Del Libertador B.O'Higgins,1696,2592,4288,0.6
+2022,6,Servicio de Salud Del Maule,2483,3760,6243,0.6
+2022,6,Servicio de Salud Del Reloncaví,870,1416,2286,0.62
+2022,6,Servicio de Salud Los Rios,838,1415,2253,0.63
+2022,6,Servicio de Salud Magallanes,329,345,674,0.51
+2022,6,Servicio de Salud Metropolitano Central,1360,1645,3005,0.55
+2022,6,Servicio de Salud Metropolitano Norte,1392,2560,3952,0.65
+2022,6,Servicio de Salud Metropolitano Occidente,2487,3017,5504,0.55
+2022,6,Servicio de Salud Metropolitano Oriente,1065,1767,2832,0.62
+2022,6,Servicio de Salud Metropolitano Sur,2149,4056,6205,0.65
+2022,6,Servicio de Salud Metropolitano Sur Oriente,2909,2981,5890,0.51
+2022,6,Servicio de Salud Osorno,550,735,1285,0.57
+2022,6,Servicio de Salud Talcahuano,669,1009,1678,0.6
+2022,6,Servicio de Salud Tarapacá,491,1177,1668,0.71
+2022,6,Servicio de Salud Valparaíso San Antonio,753,1821,2574,0.71
+2022,6,Servicio de Salud Viña del Mar Quillota,1427,2511,3938,0.64
+2022,6,Servicio de Salud Ñuble,1280,1652,2932,0.56
+2022,7,Servicio de Salud Aconcagua,595,510,1105,0.46
+2022,7,Servicio de Salud Antofagasta,510,1514,2024,0.75
+2022,7,Servicio de Salud Araucanía Norte,175,576,751,0.77
+2022,7,Servicio de Salud Araucanía Sur,1109,1757,2866,0.61
+2022,7,Servicio de Salud Arauco,261,306,567,0.54
+2022,7,Servicio de Salud Arica y Parinacota,325,1272,1597,0.8
+2022,7,Servicio de Salud Atacama,339,376,715,0.53
+2022,7,Servicio de Salud Aysén,95,206,301,0.68
+2022,7,Servicio de Salud Biobío,372,1141,1513,0.75
+2022,7,Servicio de Salud Chiloé,178,538,716,0.75
+2022,7,Servicio de Salud Concepción,324,1121,1445,0.78
+2022,7,Servicio de Salud Coquimbo,745,1792,2537,0.71
+2022,7,Servicio de Salud Del Libertador B.O'Higgins,863,1870,2733,0.68
+2022,7,Servicio de Salud Del Maule,1498,3015,4513,0.67
+2022,7,Servicio de Salud Del Reloncaví,537,1076,1613,0.67
+2022,7,Servicio de Salud Los Rios,455,1037,1492,0.7
+2022,7,Servicio de Salud Magallanes,193,267,460,0.58
+2022,7,Servicio de Salud Metropolitano Central,763,1051,1814,0.58
+2022,7,Servicio de Salud Metropolitano Norte,694,1471,2165,0.68
+2022,7,Servicio de Salud Metropolitano Occidente,1810,2192,4002,0.55
+2022,7,Servicio de Salud Metropolitano Oriente,651,1187,1838,0.65
+2022,7,Servicio de Salud Metropolitano Sur,1187,2885,4072,0.71
+2022,7,Servicio de Salud Metropolitano Sur Oriente,1849,1928,3777,0.51
+2022,7,Servicio de Salud Osorno,312,513,825,0.62
+2022,7,Servicio de Salud Talcahuano,373,663,1036,0.64
+2022,7,Servicio de Salud Tarapacá,269,961,1230,0.78
+2022,7,Servicio de Salud Valparaíso San Antonio,428,1501,1929,0.78
+2022,7,Servicio de Salud Viña del Mar Quillota,786,2295,3081,0.74
+2022,7,Servicio de Salud Ñuble,777,998,1775,0.56
+2022,8,Servicio de Salud Aconcagua,599,493,1092,0.45
+2022,8,Servicio de Salud Antofagasta,384,1391,1775,0.78
+2022,8,Servicio de Salud Araucanía Norte,232,584,816,0.72
+2022,8,Servicio de Salud Araucanía Sur,1022,1716,2738,0.63
+2022,8,Servicio de Salud Arauco,233,284,517,0.55
+2022,8,Servicio de Salud Arica y Parinacota,253,1396,1649,0.85
+2022,8,Servicio de Salud Atacama,386,340,726,0.47
+2022,8,Servicio de Salud Aysén,87,207,294,0.7
+2022,8,Servicio de Salud Biobío,323,1201,1524,0.79
+2022,8,Servicio de Salud Chiloé,188,506,694,0.73
+2022,8,Servicio de Salud Concepción,342,1217,1559,0.78
+2022,8,Servicio de Salud Coquimbo,677,1764,2441,0.72
+2022,8,Servicio de Salud Del Libertador B.O'Higgins,800,1934,2734,0.71
+2022,8,Servicio de Salud Del Maule,1203,3107,4310,0.72
+2022,8,Servicio de Salud Del Reloncaví,458,1013,1471,0.69
+2022,8,Servicio de Salud Los Rios,504,1061,1565,0.68
+2022,8,Servicio de Salud Magallanes,171,264,435,0.61
+2022,8,Servicio de Salud Metropolitano Central,850,1178,2028,0.58
+2022,8,Servicio de Salud Metropolitano Norte,493,1491,1984,0.75
+2022,8,Servicio de Salud Metropolitano Occidente,1660,2014,3674,0.55
+2022,8,Servicio de Salud Metropolitano Oriente,591,1263,1854,0.68
+2022,8,Servicio de Salud Metropolitano Sur,1070,2951,4021,0.73
+2022,8,Servicio de Salud Metropolitano Sur Oriente,1628,1848,3476,0.53
+2022,8,Servicio de Salud Osorno,387,537,924,0.58
+2022,8,Servicio de Salud Talcahuano,311,682,993,0.69
+2022,8,Servicio de Salud Tarapacá,218,900,1118,0.81
+2022,8,Servicio de Salud Valparaíso San Antonio,400,1567,1967,0.8
+2022,8,Servicio de Salud Viña del Mar Quillota,686,2326,3012,0.77
+2022,8,Servicio de Salud Ñuble,722,1076,1798,0.6
+2022,9,Servicio de Salud Aconcagua,558,401,959,0.42
+2022,9,Servicio de Salud Antofagasta,344,1277,1621,0.79
+2022,9,Servicio de Salud Araucanía Norte,209,527,736,0.72
+2022,9,Servicio de Salud Araucanía Sur,923,1475,2398,0.62
+2022,9,Servicio de Salud Arauco,226,266,492,0.54
+2022,9,Servicio de Salud Arica y Parinacota,191,1232,1423,0.87
+2022,9,Servicio de Salud Atacama,285,324,609,0.53
+2022,9,Servicio de Salud Aysén,86,139,225,0.62
+2022,9,Servicio de Salud Biobío,316,968,1284,0.75
+2022,9,Servicio de Salud Chiloé,117,405,522,0.78
+2022,9,Servicio de Salud Concepción,188,908,1096,0.83
+2022,9,Servicio de Salud Coquimbo,595,1495,2090,0.72
+2022,9,Servicio de Salud Del Libertador B.O'Higgins,699,1636,2335,0.7
+2022,9,Servicio de Salud Del Maule,942,2393,3335,0.72
+2022,9,Servicio de Salud Del Reloncaví,425,947,1372,0.69
+2022,9,Servicio de Salud Los Rios,448,985,1433,0.69
+2022,9,Servicio de Salud Magallanes,167,275,442,0.62
+2022,9,Servicio de Salud Metropolitano Central,684,928,1612,0.58
+2022,9,Servicio de Salud Metropolitano Norte,475,967,1442,0.67
+2022,9,Servicio de Salud Metropolitano Occidente,1510,1960,3470,0.56
+2022,9,Servicio de Salud Metropolitano Oriente,559,1143,1702,0.67
+2022,9,Servicio de Salud Metropolitano Sur,894,2404,3298,0.73
+2022,9,Servicio de Salud Metropolitano Sur Oriente,1450,1578,3028,0.52
+2022,9,Servicio de Salud Osorno,302,507,809,0.63
+2022,9,Servicio de Salud Talcahuano,333,565,898,0.63
+2022,9,Servicio de Salud Tarapacá,213,831,1044,0.8
+2022,9,Servicio de Salud Valparaíso San Antonio,314,1323,1637,0.81
+2022,9,Servicio de Salud Viña del Mar Quillota,563,1867,2430,0.77
+2022,9,Servicio de Salud Ñuble,625,900,1525,0.59
+2023,0,Servicio de Salud Aconcagua,1592,229,1821,0.13
+2023,0,Servicio de Salud Antofagasta,2686,686,3372,0.2
+2023,0,Servicio de Salud Araucanía Norte,1006,357,1363,0.26
+2023,0,Servicio de Salud Araucanía Sur,4157,769,4926,0.16
+2023,0,Servicio de Salud Arauco,1009,258,1267,0.2
+2023,0,Servicio de Salud Arica y Parinacota,1121,689,1810,0.38
+2023,0,Servicio de Salud Atacama,1452,363,1815,0.2
+2023,0,Servicio de Salud Aysén,369,67,436,0.15
+2023,0,Servicio de Salud Biobío,2493,202,2695,0.07
+2023,0,Servicio de Salud Chiloé,971,166,1137,0.15
+2023,0,Servicio de Salud Concepción,1994,693,2687,0.26
+2023,0,Servicio de Salud Coquimbo,4015,841,4856,0.17
+2023,0,Servicio de Salud Del Libertador B.O'Higgins,3886,959,4845,0.2
+2023,0,Servicio de Salud Del Maule,6228,1944,8172,0.24
+2023,0,Servicio de Salud Del Reloncaví,2294,306,2600,0.12
+2023,0,Servicio de Salud Los Rios,1598,285,1883,0.15
+2023,0,Servicio de Salud Magallanes,680,68,748,0.09
+2023,0,Servicio de Salud Metropolitano Central,2790,1148,3938,0.29
+2023,0,Servicio de Salud Metropolitano Norte,4531,1246,5777,0.22
+2023,0,Servicio de Salud Metropolitano Occidente,5233,1471,6704,0.22
+2023,0,Servicio de Salud Metropolitano Oriente,1986,666,2652,0.25
+2023,0,Servicio de Salud Metropolitano Sur,5237,1198,6435,0.19
+2023,0,Servicio de Salud Metropolitano Sur Oriente,5040,1564,6604,0.24
+2023,0,Servicio de Salud Osorno,1193,230,1423,0.16
+2023,0,Servicio de Salud Talcahuano,1858,195,2053,0.09
+2023,0,Servicio de Salud Tarapacá,1774,571,2345,0.24
+2023,0,Servicio de Salud Valparaíso San Antonio,2023,711,2734,0.26
+2023,0,Servicio de Salud Viña del Mar Quillota,4078,975,5053,0.19
+2023,0,Servicio de Salud Ñuble,2405,465,2870,0.16
+2023,1,Servicio de Salud Aconcagua,783,461,1244,0.37
+2023,1,Servicio de Salud Antofagasta,2022,969,2991,0.32
+2023,1,Servicio de Salud Araucanía Norte,656,478,1134,0.42
+2023,1,Servicio de Salud Araucanía Sur,2929,1495,4424,0.34
+2023,1,Servicio de Salud Arauco,604,414,1018,0.41
+2023,1,Servicio de Salud Arica y Parinacota,1136,877,2013,0.44
+2023,1,Servicio de Salud Atacama,805,537,1342,0.4
+2023,1,Servicio de Salud Aysén,312,111,423,0.26
+2023,1,Servicio de Salud Biobío,1745,604,2349,0.26
+2023,1,Servicio de Salud Chiloé,830,280,1110,0.25
+2023,1,Servicio de Salud Concepción,1670,836,2506,0.33
+2023,1,Servicio de Salud Coquimbo,3062,1182,4244,0.28
+2023,1,Servicio de Salud Del Libertador B.O'Higgins,3130,1234,4364,0.28
+2023,1,Servicio de Salud Del Maule,4341,1825,6166,0.3
+2023,1,Servicio de Salud Del Reloncaví,1513,578,2091,0.28
+2023,1,Servicio de Salud Los Rios,1128,610,1738,0.35
+2023,1,Servicio de Salud Magallanes,485,169,654,0.26
+2023,1,Servicio de Salud Metropolitano Central,1761,1578,3339,0.47
+2023,1,Servicio de Salud Metropolitano Norte,3532,1711,5243,0.33
+2023,1,Servicio de Salud Metropolitano Occidente,2978,1906,4884,0.39
+2023,1,Servicio de Salud Metropolitano Oriente,1351,961,2312,0.42
+2023,1,Servicio de Salud Metropolitano Sur,3760,2142,5902,0.36
+2023,1,Servicio de Salud Metropolitano Sur Oriente,3012,1933,4945,0.39
+2023,1,Servicio de Salud Osorno,694,362,1056,0.34
+2023,1,Servicio de Salud Talcahuano,1401,457,1858,0.25
+2023,1,Servicio de Salud Tarapacá,1138,907,2045,0.44
+2023,1,Servicio de Salud Valparaíso San Antonio,1380,796,2176,0.37
+2023,1,Servicio de Salud Viña del Mar Quillota,2501,1463,3964,0.37
+2023,1,Servicio de Salud Ñuble,1500,746,2246,0.33
+2023,2,Servicio de Salud Aconcagua,733,537,1270,0.42
+2023,2,Servicio de Salud Antofagasta,1215,1151,2366,0.49
+2023,2,Servicio de Salud Araucanía Norte,537,523,1060,0.49
+2023,2,Servicio de Salud Araucanía Sur,2104,1543,3647,0.42
+2023,2,Servicio de Salud Arauco,472,430,902,0.48
+2023,2,Servicio de Salud Arica y Parinacota,666,859,1525,0.56
+2023,2,Servicio de Salud Atacama,697,523,1220,0.43
+2023,2,Servicio de Salud Aysén,211,111,322,0.34
+2023,2,Servicio de Salud Biobío,1226,765,1991,0.38
+2023,2,Servicio de Salud Chiloé,614,412,1026,0.4
+2023,2,Servicio de Salud Concepción,1228,885,2113,0.42
+2023,2,Servicio de Salud Coquimbo,2167,1392,3559,0.39
+2023,2,Servicio de Salud Del Libertador B.O'Higgins,2410,1730,4140,0.42
+2023,2,Servicio de Salud Del Maule,3285,2488,5773,0.43
+2023,2,Servicio de Salud Del Reloncaví,1048,745,1793,0.42
+2023,2,Servicio de Salud Los Rios,786,683,1469,0.46
+2023,2,Servicio de Salud Magallanes,350,181,531,0.34
+2023,2,Servicio de Salud Metropolitano Central,1187,1295,2482,0.52
+2023,2,Servicio de Salud Metropolitano Norte,2616,1595,4211,0.38
+2023,2,Servicio de Salud Metropolitano Occidente,2378,2051,4429,0.46
+2023,2,Servicio de Salud Metropolitano Oriente,1014,1011,2025,0.5
+2023,2,Servicio de Salud Metropolitano Sur,2625,2173,4798,0.45
+2023,2,Servicio de Salud Metropolitano Sur Oriente,2653,2230,4883,0.46
+2023,2,Servicio de Salud Osorno,493,464,957,0.48
+2023,2,Servicio de Salud Talcahuano,1074,639,1713,0.37
+2023,2,Servicio de Salud Tarapacá,815,924,1739,0.53
+2023,2,Servicio de Salud Valparaíso San Antonio,1166,879,2045,0.43
+2023,2,Servicio de Salud Viña del Mar Quillota,2110,1663,3773,0.44
+2023,2,Servicio de Salud Ñuble,1230,855,2085,0.41
+2023,3,Servicio de Salud Aconcagua,682,571,1253,0.46
+2023,3,Servicio de Salud Antofagasta,1092,1474,2566,0.57
+2023,3,Servicio de Salud Araucanía Norte,387,587,974,0.6
+2023,3,Servicio de Salud Araucanía Sur,1715,1915,3630,0.53
+2023,3,Servicio de Salud Arauco,329,403,732,0.55
+2023,3,Servicio de Salud Arica y Parinacota,691,1004,1695,0.59
+2023,3,Servicio de Salud Atacama,459,544,1003,0.54
+2023,3,Servicio de Salud Aysén,163,169,332,0.51
+2023,3,Servicio de Salud Biobío,875,909,1784,0.51
+2023,3,Servicio de Salud Chiloé,458,456,914,0.5
+2023,3,Servicio de Salud Concepción,888,963,1851,0.52
+2023,3,Servicio de Salud Coquimbo,1725,1643,3368,0.49
+2023,3,Servicio de Salud Del Libertador B.O'Higgins,2145,1744,3889,0.45
+2023,3,Servicio de Salud Del Maule,3070,2752,5822,0.47
+2023,3,Servicio de Salud Del Reloncaví,970,924,1894,0.49
+2023,3,Servicio de Salud Los Rios,697,713,1410,0.51
+2023,3,Servicio de Salud Magallanes,322,207,529,0.39
+2023,3,Servicio de Salud Metropolitano Central,1129,1518,2647,0.57
+2023,3,Servicio de Salud Metropolitano Norte,2104,2001,4105,0.49
+2023,3,Servicio de Salud Metropolitano Occidente,2075,2499,4574,0.55
+2023,3,Servicio de Salud Metropolitano Oriente,864,1094,1958,0.56
+2023,3,Servicio de Salud Metropolitano Sur,2341,2720,5061,0.54
+2023,3,Servicio de Salud Metropolitano Sur Oriente,2374,2445,4819,0.51
+2023,3,Servicio de Salud Osorno,433,550,983,0.56
+2023,3,Servicio de Salud Talcahuano,1042,806,1848,0.44
+2023,3,Servicio de Salud Tarapacá,683,992,1675,0.59
+2023,3,Servicio de Salud Valparaíso San Antonio,948,974,1922,0.51
+2023,3,Servicio de Salud Viña del Mar Quillota,1695,1907,3602,0.53
+2023,3,Servicio de Salud Ñuble,1172,974,2146,0.45
+2023,4,Servicio de Salud Aconcagua,580,682,1262,0.54
+2023,4,Servicio de Salud Antofagasta,792,1475,2267,0.65
+2023,4,Servicio de Salud Araucanía Norte,376,725,1101,0.66
+2023,4,Servicio de Salud Araucanía Sur,1542,2044,3586,0.57
+2023,4,Servicio de Salud Arauco,274,406,680,0.6
+2023,4,Servicio de Salud Arica y Parinacota,743,1362,2105,0.65
+2023,4,Servicio de Salud Atacama,379,683,1062,0.64
+2023,4,Servicio de Salud Aysén,141,194,335,0.58
+2023,4,Servicio de Salud Biobío,753,1192,1945,0.61
+2023,4,Servicio de Salud Chiloé,368,533,901,0.59
+2023,4,Servicio de Salud Concepción,742,1160,1902,0.61
+2023,4,Servicio de Salud Coquimbo,1487,1951,3438,0.57
+2023,4,Servicio de Salud Del Libertador B.O'Higgins,1930,1999,3929,0.51
+2023,4,Servicio de Salud Del Maule,2970,3415,6385,0.53
+2023,4,Servicio de Salud Del Reloncaví,831,1064,1895,0.56
+2023,4,Servicio de Salud Los Rios,753,957,1710,0.56
+2023,4,Servicio de Salud Magallanes,276,256,532,0.48
+2023,4,Servicio de Salud Metropolitano Central,1000,1575,2575,0.61
+2023,4,Servicio de Salud Metropolitano Norte,1740,2352,4092,0.57
+2023,4,Servicio de Salud Metropolitano Occidente,1857,2871,4728,0.61
+2023,4,Servicio de Salud Metropolitano Oriente,751,1293,2044,0.63
+2023,4,Servicio de Salud Metropolitano Sur,2045,3151,5196,0.61
+2023,4,Servicio de Salud Metropolitano Sur Oriente,2281,3044,5325,0.57
+2023,4,Servicio de Salud Osorno,412,608,1020,0.6
+2023,4,Servicio de Salud Talcahuano,839,961,1800,0.53
+2023,4,Servicio de Salud Tarapacá,460,1068,1528,0.7
+2023,4,Servicio de Salud Valparaíso San Antonio,800,1253,2053,0.61
+2023,4,Servicio de Salud Viña del Mar Quillota,1628,2303,3931,0.59
+2023,4,Servicio de Salud Ñuble,1011,1226,2237,0.55
+2023,5,Servicio de Salud Aconcagua,550,749,1299,0.58
+2023,5,Servicio de Salud Antofagasta,736,1495,2231,0.67
+2023,5,Servicio de Salud Araucanía Norte,334,824,1158,0.71
+2023,5,Servicio de Salud Araucanía Sur,1397,2243,3640,0.62
+2023,5,Servicio de Salud Arauco,213,415,628,0.66
+2023,5,Servicio de Salud Arica y Parinacota,660,1517,2177,0.7
+2023,5,Servicio de Salud Atacama,312,666,978,0.68
+2023,5,Servicio de Salud Aysén,149,222,371,0.6
+2023,5,Servicio de Salud Biobío,690,1108,1798,0.62
+2023,5,Servicio de Salud Chiloé,309,527,836,0.63
+2023,5,Servicio de Salud Concepción,600,1159,1759,0.66
+2023,5,Servicio de Salud Coquimbo,1390,2177,3567,0.61
+2023,5,Servicio de Salud Del Libertador B.O'Higgins,1662,2089,3751,0.56
+2023,5,Servicio de Salud Del Maule,2639,3597,6236,0.58
+2023,5,Servicio de Salud Del Reloncaví,716,1149,1865,0.62
+2023,5,Servicio de Salud Los Rios,618,1119,1737,0.64
+2023,5,Servicio de Salud Magallanes,174,273,447,0.61
+2023,5,Servicio de Salud Metropolitano Central,875,1772,2647,0.67
+2023,5,Servicio de Salud Metropolitano Norte,1457,2348,3805,0.62
+2023,5,Servicio de Salud Metropolitano Occidente,1666,3107,4773,0.65
+2023,5,Servicio de Salud Metropolitano Oriente,658,1399,2057,0.68
+2023,5,Servicio de Salud Metropolitano Sur,1846,3321,5167,0.64
+2023,5,Servicio de Salud Metropolitano Sur Oriente,2064,3080,5144,0.6
+2023,5,Servicio de Salud Osorno,345,555,900,0.62
+2023,5,Servicio de Salud Talcahuano,742,1011,1753,0.58
+2023,5,Servicio de Salud Tarapacá,397,1129,1526,0.74
+2023,5,Servicio de Salud Valparaíso San Antonio,740,1294,2034,0.64
+2023,5,Servicio de Salud Viña del Mar Quillota,1356,2490,3846,0.65
+2023,5,Servicio de Salud Ñuble,909,1360,2269,0.6
+2023,6,Servicio de Salud Aconcagua,609,769,1378,0.56
+2023,6,Servicio de Salud Antofagasta,919,1780,2699,0.66
+2023,6,Servicio de Salud Araucanía Norte,403,968,1371,0.71
+2023,6,Servicio de Salud Araucanía Sur,1943,2553,4496,0.57
+2023,6,Servicio de Salud Arauco,460,640,1100,0.58
+2023,6,Servicio de Salud Arica y Parinacota,770,1929,2699,0.71
+2023,6,Servicio de Salud Atacama,586,739,1325,0.56
+2023,6,Servicio de Salud Aysén,222,273,495,0.55
+2023,6,Servicio de Salud Biobío,910,1903,2813,0.68
+2023,6,Servicio de Salud Chiloé,345,526,871,0.6
+2023,6,Servicio de Salud Concepción,752,1772,2524,0.7
+2023,6,Servicio de Salud Coquimbo,1868,2733,4601,0.59
+2023,6,Servicio de Salud Del Libertador B.O'Higgins,1782,2422,4204,0.58
+2023,6,Servicio de Salud Del Maule,2411,3796,6207,0.61
+2023,6,Servicio de Salud Del Reloncaví,826,1324,2150,0.62
+2023,6,Servicio de Salud Los Rios,760,1250,2010,0.62
+2023,6,Servicio de Salud Magallanes,381,375,756,0.5
+2023,6,Servicio de Salud Metropolitano Central,1302,2153,3455,0.62
+2023,6,Servicio de Salud Metropolitano Norte,1683,2946,4629,0.64
+2023,6,Servicio de Salud Metropolitano Occidente,2399,3572,5971,0.6
+2023,6,Servicio de Salud Metropolitano Oriente,1017,1731,2748,0.63
+2023,6,Servicio de Salud Metropolitano Sur,2043,3847,5890,0.65
+2023,6,Servicio de Salud Metropolitano Sur Oriente,2762,3776,6538,0.58
+2023,6,Servicio de Salud Osorno,417,709,1126,0.63
+2023,6,Servicio de Salud Talcahuano,790,1209,1999,0.6
+2023,6,Servicio de Salud Tarapacá,497,1312,1809,0.73
+2023,6,Servicio de Salud Valparaíso San Antonio,823,1710,2533,0.68
+2023,6,Servicio de Salud Viña del Mar Quillota,1528,2789,4317,0.65
+2023,6,Servicio de Salud Ñuble,1267,1647,2914,0.57
+2023,7,Servicio de Salud Aconcagua,610,683,1293,0.53
+2023,7,Servicio de Salud Antofagasta,620,1457,2077,0.7
+2023,7,Servicio de Salud Araucanía Norte,261,719,980,0.73
+2023,7,Servicio de Salud Araucanía Sur,1381,1942,3323,0.58
+2023,7,Servicio de Salud Arauco,242,402,644,0.62
+2023,7,Servicio de Salud Arica y Parinacota,401,1535,1936,0.79
+2023,7,Servicio de Salud Atacama,409,553,962,0.57
+2023,7,Servicio de Salud Aysén,103,205,308,0.67
+2023,7,Servicio de Salud Biobío,506,1218,1724,0.71
+2023,7,Servicio de Salud Chiloé,196,518,714,0.73
+2023,7,Servicio de Salud Concepción,409,1324,1733,0.76
+2023,7,Servicio de Salud Coquimbo,1063,2214,3277,0.68
+2023,7,Servicio de Salud Del Libertador B.O'Higgins,1057,1970,3027,0.65
+2023,7,Servicio de Salud Del Maule,1750,3424,5174,0.66
+2023,7,Servicio de Salud Del Reloncaví,561,1126,1687,0.67
+2023,7,Servicio de Salud Los Rios,587,1192,1779,0.67
+2023,7,Servicio de Salud Magallanes,208,277,485,0.57
+2023,7,Servicio de Salud Metropolitano Central,813,1649,2462,0.67
+2023,7,Servicio de Salud Metropolitano Norte,857,1912,2769,0.69
+2023,7,Servicio de Salud Metropolitano Occidente,1687,2700,4387,0.62
+2023,7,Servicio de Salud Metropolitano Oriente,605,1403,2008,0.7
+2023,7,Servicio de Salud Metropolitano Sur,1242,3198,4440,0.72
+2023,7,Servicio de Salud Metropolitano Sur Oriente,1808,2735,4543,0.6
+2023,7,Servicio de Salud Osorno,328,589,917,0.64
+2023,7,Servicio de Salud Talcahuano,448,716,1164,0.62
+2023,7,Servicio de Salud Tarapacá,331,1034,1365,0.76
+2023,7,Servicio de Salud Valparaíso San Antonio,474,1427,1901,0.75
+2023,7,Servicio de Salud Viña del Mar Quillota,959,2662,3621,0.74
+2023,7,Servicio de Salud Ñuble,810,1227,2037,0.6
+2023,8,Servicio de Salud Aconcagua,577,802,1379,0.58
+2023,8,Servicio de Salud Antofagasta,586,1634,2220,0.74
+2023,8,Servicio de Salud Araucanía Norte,253,736,989,0.74
+2023,8,Servicio de Salud Araucanía Sur,1325,1964,3289,0.6
+2023,8,Servicio de Salud Arauco,240,443,683,0.65
+2023,8,Servicio de Salud Arica y Parinacota,359,1571,1930,0.81
+2023,8,Servicio de Salud Atacama,324,485,809,0.6
+2023,8,Servicio de Salud Aysén,111,202,313,0.65
+2023,8,Servicio de Salud Biobío,500,1197,1697,0.71
+2023,8,Servicio de Salud Chiloé,169,511,680,0.75
+2023,8,Servicio de Salud Concepción,388,1484,1872,0.79
+2023,8,Servicio de Salud Coquimbo,879,2380,3259,0.73
+2023,8,Servicio de Salud Del Libertador B.O'Higgins,896,1991,2887,0.69
+2023,8,Servicio de Salud Del Maule,1511,3425,4936,0.69
+2023,8,Servicio de Salud Del Reloncaví,507,1139,1646,0.69
+2023,8,Servicio de Salud Los Rios,590,1154,1744,0.66
+2023,8,Servicio de Salud Magallanes,197,258,455,0.57
+2023,8,Servicio de Salud Metropolitano Central,720,1531,2251,0.68
+2023,8,Servicio de Salud Metropolitano Norte,861,2372,3233,0.73
+2023,8,Servicio de Salud Metropolitano Occidente,1571,2727,4298,0.63
+2023,8,Servicio de Salud Metropolitano Oriente,642,1604,2246,0.71
+2023,8,Servicio de Salud Metropolitano Sur,1242,3230,4472,0.72
+2023,8,Servicio de Salud Metropolitano Sur Oriente,1699,2803,4502,0.62
+2023,8,Servicio de Salud Osorno,333,557,890,0.63
+2023,8,Servicio de Salud Talcahuano,399,766,1165,0.66
+2023,8,Servicio de Salud Tarapacá,362,1057,1419,0.74
+2023,8,Servicio de Salud Valparaíso San Antonio,422,1701,2123,0.8
+2023,8,Servicio de Salud Viña del Mar Quillota,890,2786,3676,0.76
+2023,8,Servicio de Salud Ñuble,751,1231,1982,0.62
+2023,9,Servicio de Salud Aconcagua,560,716,1276,0.56
+2023,9,Servicio de Salud Antofagasta,522,1403,1925,0.73
+2023,9,Servicio de Salud Araucanía Norte,250,705,955,0.74
+2023,9,Servicio de Salud Araucanía Sur,1243,1695,2938,0.58
+2023,9,Servicio de Salud Arauco,260,406,666,0.61
+2023,9,Servicio de Salud Arica y Parinacota,326,1412,1738,0.81
+2023,9,Servicio de Salud Atacama,315,472,787,0.6
+2023,9,Servicio de Salud Aysén,75,158,233,0.68
+2023,9,Servicio de Salud Biobío,389,1085,1474,0.74
+2023,9,Servicio de Salud Chiloé,159,392,551,0.71
+2023,9,Servicio de Salud Concepción,305,1255,1560,0.8
+2023,9,Servicio de Salud Coquimbo,754,1927,2681,0.72
+2023,9,Servicio de Salud Del Libertador B.O'Higgins,710,1753,2463,0.71
+2023,9,Servicio de Salud Del Maule,1343,2861,4204,0.68
+2023,9,Servicio de Salud Del Reloncaví,531,1077,1608,0.67
+2023,9,Servicio de Salud Los Rios,542,1077,1619,0.67
+2023,9,Servicio de Salud Magallanes,173,264,437,0.6
+2023,9,Servicio de Salud Metropolitano Central,744,1479,2223,0.67
+2023,9,Servicio de Salud Metropolitano Norte,526,1141,1667,0.68
+2023,9,Servicio de Salud Metropolitano Occidente,1388,2351,3739,0.63
+2023,9,Servicio de Salud Metropolitano Oriente,658,1517,2175,0.7
+2023,9,Servicio de Salud Metropolitano Sur,1132,2883,4015,0.72
+2023,9,Servicio de Salud Metropolitano Sur Oriente,1366,2538,3904,0.65
+2023,9,Servicio de Salud Osorno,335,543,878,0.62
+2023,9,Servicio de Salud Talcahuano,431,661,1092,0.61
+2023,9,Servicio de Salud Tarapacá,301,998,1299,0.77
+2023,9,Servicio de Salud Valparaíso San Antonio,423,1588,2011,0.79
+2023,9,Servicio de Salud Viña del Mar Quillota,771,2442,3213,0.76
+2023,9,Servicio de Salud Ñuble,762,1150,1912,0.6
+2024,0,Servicio de Salud Aconcagua,1440,263,1703,0.15
+2024,0,Servicio de Salud Antofagasta,2787,611,3398,0.18
+2024,0,Servicio de Salud Araucanía Norte,1114,263,1377,0.19
+2024,0,Servicio de Salud Araucanía Sur,4121,577,4698,0.12
+2024,0,Servicio de Salud Arauco,943,173,1116,0.16
+2024,0,Servicio de Salud Arica y Parinacota,1144,610,1754,0.35
+2024,0,Servicio de Salud Atacama,1578,347,1925,0.18
+2024,0,Servicio de Salud Aysén,456,54,510,0.11
+2024,0,Servicio de Salud Biobío,2398,159,2557,0.06
+2024,0,Servicio de Salud Chiloé,956,161,1117,0.14
+2024,0,Servicio de Salud Concepción,1967,693,2660,0.26
+2024,0,Servicio de Salud Coquimbo,3673,645,4318,0.15
+2024,0,Servicio de Salud Del Libertador B.O'Higgins,4090,791,4881,0.16
+2024,0,Servicio de Salud Del Maule,5901,1226,7127,0.17
+2024,0,Servicio de Salud Del Reloncaví,2149,320,2469,0.13
+2024,0,Servicio de Salud Los Rios,1631,292,1923,0.15
+2024,0,Servicio de Salud Magallanes,605,69,674,0.1
+2024,0,Servicio de Salud Metropolitano Central,3417,1285,4702,0.27
+2024,0,Servicio de Salud Metropolitano Norte,4275,1045,5320,0.2
+2024,0,Servicio de Salud Metropolitano Occidente,5571,1193,6764,0.18
+2024,0,Servicio de Salud Metropolitano Oriente,2104,643,2747,0.23
+2024,0,Servicio de Salud Metropolitano Sur,5230,981,6211,0.16
+2024,0,Servicio de Salud Metropolitano Sur Oriente,5733,1218,6951,0.18
+2024,0,Servicio de Salud Osorno,992,212,1204,0.18
+2024,0,Servicio de Salud Talcahuano,1729,135,1864,0.07
+2024,0,Servicio de Salud Tarapacá,1796,706,2502,0.28
+2024,0,Servicio de Salud Valparaíso San Antonio,2203,662,2865,0.23
+2024,0,Servicio de Salud Viña del Mar Quillota,4126,1107,5233,0.21
+2024,0,Servicio de Salud Ñuble,2355,447,2802,0.16
+2024,1,Servicio de Salud Aconcagua,928,470,1398,0.34
+2024,1,Servicio de Salud Antofagasta,2336,1144,3480,0.33
+2024,1,Servicio de Salud Araucanía Norte,864,536,1400,0.38
+2024,1,Servicio de Salud Araucanía Sur,3362,1229,4591,0.27
+2024,1,Servicio de Salud Arauco,678,313,991,0.32
+2024,1,Servicio de Salud Arica y Parinacota,804,965,1769,0.55
+2024,1,Servicio de Salud Atacama,872,504,1376,0.37
+2024,1,Servicio de Salud Aysén,371,127,498,0.26
+2024,1,Servicio de Salud Biobío,1789,655,2444,0.27
+2024,1,Servicio de Salud Chiloé,852,280,1132,0.25
+2024,1,Servicio de Salud Concepción,1446,924,2370,0.39
+2024,1,Servicio de Salud Coquimbo,2942,1106,4048,0.27
+2024,1,Servicio de Salud Del Libertador B.O'Higgins,3299,1424,4723,0.3
+2024,1,Servicio de Salud Del Maule,4814,1997,6811,0.29
+2024,1,Servicio de Salud Del Reloncaví,1624,693,2317,0.3
+2024,1,Servicio de Salud Los Rios,1347,690,2037,0.34
+2024,1,Servicio de Salud Magallanes,529,151,680,0.22
+2024,1,Servicio de Salud Metropolitano Central,2417,1845,4262,0.43
+2024,1,Servicio de Salud Metropolitano Norte,3432,2079,5511,0.38
+2024,1,Servicio de Salud Metropolitano Occidente,3644,1856,5500,0.34
+2024,1,Servicio de Salud Metropolitano Oriente,1613,1104,2717,0.41
+2024,1,Servicio de Salud Metropolitano Sur,4034,2415,6449,0.37
+2024,1,Servicio de Salud Metropolitano Sur Oriente,3771,2146,5917,0.36
+2024,1,Servicio de Salud Osorno,706,335,1041,0.32
+2024,1,Servicio de Salud Talcahuano,1588,472,2060,0.23
+2024,1,Servicio de Salud Tarapacá,1348,1232,2580,0.48
+2024,1,Servicio de Salud Valparaíso San Antonio,1533,947,2480,0.38
+2024,1,Servicio de Salud Viña del Mar Quillota,2761,1768,4529,0.39
+2024,1,Servicio de Salud Ñuble,1703,736,2439,0.3
+2024,2,Servicio de Salud Aconcagua,810,545,1355,0.4
+2024,2,Servicio de Salud Antofagasta,1349,1253,2602,0.48
+2024,2,Servicio de Salud Araucanía Norte,622,586,1208,0.49
+2024,2,Servicio de Salud Araucanía Sur,2580,1485,4065,0.37
+2024,2,Servicio de Salud Arauco,633,375,1008,0.37
+2024,2,Servicio de Salud Arica y Parinacota,631,1014,1645,0.62
+2024,2,Servicio de Salud Atacama,748,626,1374,0.46
+2024,2,Servicio de Salud Aysén,256,154,410,0.38
+2024,2,Servicio de Salud Biobío,1466,853,2319,0.37
+2024,2,Servicio de Salud Chiloé,713,446,1159,0.38
+2024,2,Servicio de Salud Concepción,1244,1084,2328,0.47
+2024,2,Servicio de Salud Coquimbo,2288,1417,3705,0.38
+2024,2,Servicio de Salud Del Libertador B.O'Higgins,2715,1760,4475,0.39
+2024,2,Servicio de Salud Del Maule,4060,2763,6823,0.4
+2024,2,Servicio de Salud Del Reloncaví,1284,834,2118,0.39
+2024,2,Servicio de Salud Los Rios,1079,824,1903,0.43
+2024,2,Servicio de Salud Magallanes,353,208,561,0.37
+2024,2,Servicio de Salud Metropolitano Central,1771,1536,3307,0.46
+2024,2,Servicio de Salud Metropolitano Norte,2702,2287,4989,0.46
+2024,2,Servicio de Salud Metropolitano Occidente,3159,2068,5227,0.4
+2024,2,Servicio de Salud Metropolitano Oriente,1290,1195,2485,0.48
+2024,2,Servicio de Salud Metropolitano Sur,3204,2744,5948,0.46
+2024,2,Servicio de Salud Metropolitano Sur Oriente,2913,2535,5448,0.47
+2024,2,Servicio de Salud Osorno,582,390,972,0.4
+2024,2,Servicio de Salud Talcahuano,1313,586,1899,0.31
+2024,2,Servicio de Salud Tarapacá,935,1229,2164,0.57
+2024,2,Servicio de Salud Valparaíso San Antonio,1289,1268,2557,0.5
+2024,2,Servicio de Salud Viña del Mar Quillota,2112,2018,4130,0.49
+2024,2,Servicio de Salud Ñuble,1443,851,2294,0.37
+2024,3,Servicio de Salud Aconcagua,623,548,1171,0.47
+2024,3,Servicio de Salud Antofagasta,1138,1578,2716,0.58
+2024,3,Servicio de Salud Araucanía Norte,424,610,1034,0.59
+2024,3,Servicio de Salud Araucanía Sur,1787,1500,3287,0.46
+2024,3,Servicio de Salud Arauco,326,405,731,0.55
+2024,3,Servicio de Salud Arica y Parinacota,568,1023,1591,0.64
+2024,3,Servicio de Salud Atacama,435,558,993,0.56
+2024,3,Servicio de Salud Aysén,208,177,385,0.46
+2024,3,Servicio de Salud Biobío,871,888,1759,0.5
+2024,3,Servicio de Salud Chiloé,461,539,1000,0.54
+2024,3,Servicio de Salud Concepción,929,991,1920,0.52
+2024,3,Servicio de Salud Coquimbo,1640,1460,3100,0.47
+2024,3,Servicio de Salud Del Libertador B.O'Higgins,2057,1705,3762,0.45
+2024,3,Servicio de Salud Del Maule,3062,2620,5682,0.46
+2024,3,Servicio de Salud Del Reloncaví,1021,1039,2060,0.5
+2024,3,Servicio de Salud Los Rios,702,812,1514,0.54
+2024,3,Servicio de Salud Magallanes,343,227,570,0.4
+2024,3,Servicio de Salud Metropolitano Central,1402,1602,3004,0.53
+2024,3,Servicio de Salud Metropolitano Norte,2024,2204,4228,0.52
+2024,3,Servicio de Salud Metropolitano Occidente,2161,2340,4501,0.52
+2024,3,Servicio de Salud Metropolitano Oriente,860,1167,2027,0.58
+2024,3,Servicio de Salud Metropolitano Sur,2478,2709,5187,0.52
+2024,3,Servicio de Salud Metropolitano Sur Oriente,2400,2612,5012,0.52
+2024,3,Servicio de Salud Osorno,445,455,900,0.51
+2024,3,Servicio de Salud Talcahuano,1025,741,1766,0.42
+2024,3,Servicio de Salud Tarapacá,617,1122,1739,0.65
+2024,3,Servicio de Salud Valparaíso San Antonio,896,1087,1983,0.55
+2024,3,Servicio de Salud Viña del Mar Quillota,1761,2002,3763,0.53
+2024,3,Servicio de Salud Ñuble,1055,971,2026,0.48
+2024,4,Servicio de Salud Aconcagua,538,640,1178,0.54
+2024,4,Servicio de Salud Antofagasta,849,1597,2446,0.65
+2024,4,Servicio de Salud Araucanía Norte,413,684,1097,0.62
+2024,4,Servicio de Salud Araucanía Sur,1618,1870,3488,0.54
+2024,4,Servicio de Salud Arauco,248,396,644,0.61
+2024,4,Servicio de Salud Arica y Parinacota,705,1496,2201,0.68
+2024,4,Servicio de Salud Atacama,400,706,1106,0.64
+2024,4,Servicio de Salud Aysén,164,221,385,0.57
+2024,4,Servicio de Salud Biobío,748,1065,1813,0.59
+2024,4,Servicio de Salud Chiloé,427,500,927,0.54
+2024,4,Servicio de Salud Concepción,758,1213,1971,0.62
+2024,4,Servicio de Salud Coquimbo,1428,1695,3123,0.54
+2024,4,Servicio de Salud Del Libertador B.O'Higgins,1881,1993,3874,0.51
+2024,4,Servicio de Salud Del Maule,2949,3152,6101,0.52
+2024,4,Servicio de Salud Del Reloncaví,885,1134,2019,0.56
+2024,4,Servicio de Salud Los Rios,702,1004,1706,0.59
+2024,4,Servicio de Salud Magallanes,327,238,565,0.42
+2024,4,Servicio de Salud Metropolitano Central,1230,1771,3001,0.59
+2024,4,Servicio de Salud Metropolitano Norte,1753,2361,4114,0.57
+2024,4,Servicio de Salud Metropolitano Occidente,1769,2852,4621,0.62
+2024,4,Servicio de Salud Metropolitano Oriente,789,1311,2100,0.62
+2024,4,Servicio de Salud Metropolitano Sur,2071,3189,5260,0.61
+2024,4,Servicio de Salud Metropolitano Sur Oriente,2078,3148,5226,0.6
+2024,4,Servicio de Salud Osorno,417,513,930,0.55
+2024,4,Servicio de Salud Talcahuano,865,818,1683,0.49
+2024,4,Servicio de Salud Tarapacá,512,1238,1750,0.71
+2024,4,Servicio de Salud Valparaíso San Antonio,790,1231,2021,0.61
+2024,4,Servicio de Salud Viña del Mar Quillota,1508,2431,3939,0.62
+2024,4,Servicio de Salud Ñuble,1058,1088,2146,0.51
+2024,5,Servicio de Salud Aconcagua,513,648,1161,0.56
+2024,5,Servicio de Salud Antofagasta,775,1680,2455,0.68
+2024,5,Servicio de Salud Araucanía Norte,396,804,1200,0.67
+2024,5,Servicio de Salud Araucanía Sur,1576,2228,3804,0.59
+2024,5,Servicio de Salud Arauco,222,468,690,0.68
+2024,5,Servicio de Salud Arica y Parinacota,596,1558,2154,0.72
+2024,5,Servicio de Salud Atacama,349,736,1085,0.68
+2024,5,Servicio de Salud Aysén,160,270,430,0.63
+2024,5,Servicio de Salud Biobío,657,1175,1832,0.64
+2024,5,Servicio de Salud Chiloé,387,581,968,0.6
+2024,5,Servicio de Salud Concepción,696,1281,1977,0.65
+2024,5,Servicio de Salud Coquimbo,1277,1984,3261,0.61
+2024,5,Servicio de Salud Del Libertador B.O'Higgins,1742,2228,3970,0.56
+2024,5,Servicio de Salud Del Maule,2836,3562,6398,0.56
+2024,5,Servicio de Salud Del Reloncaví,770,1321,2091,0.63
+2024,5,Servicio de Salud Los Rios,658,1060,1718,0.62
+2024,5,Servicio de Salud Magallanes,264,254,518,0.49
+2024,5,Servicio de Salud Metropolitano Central,1130,2041,3171,0.64
+2024,5,Servicio de Salud Metropolitano Norte,1594,2696,4290,0.63
+2024,5,Servicio de Salud Metropolitano Occidente,1745,3352,5097,0.66
+2024,5,Servicio de Salud Metropolitano Oriente,806,1445,2251,0.64
+2024,5,Servicio de Salud Metropolitano Sur,2016,3612,5628,0.64
+2024,5,Servicio de Salud Metropolitano Sur Oriente,2077,3502,5579,0.63
+2024,5,Servicio de Salud Osorno,361,552,913,0.6
+2024,5,Servicio de Salud Talcahuano,744,993,1737,0.57
+2024,5,Servicio de Salud Tarapacá,505,1271,1776,0.72
+2024,5,Servicio de Salud Valparaíso San Antonio,729,1418,2147,0.66
+2024,5,Servicio de Salud Viña del Mar Quillota,1500,2765,4265,0.65
+2024,5,Servicio de Salud Ñuble,931,1451,2382,0.61
+2024,6,Servicio de Salud Aconcagua,574,907,1481,0.61
+2024,6,Servicio de Salud Antofagasta,923,1889,2812,0.67
+2024,6,Servicio de Salud Araucanía Norte,491,1018,1509,0.67
+2024,6,Servicio de Salud Araucanía Sur,1826,2583,4409,0.59
+2024,6,Servicio de Salud Arauco,299,682,981,0.7
+2024,6,Servicio de Salud Arica y Parinacota,604,1841,2445,0.75
+2024,6,Servicio de Salud Atacama,389,928,1317,0.7
+2024,6,Servicio de Salud Aysén,218,414,632,0.66
+2024,6,Servicio de Salud Biobío,1072,1935,3007,0.64
+2024,6,Servicio de Salud Chiloé,358,561,919,0.61
+2024,6,Servicio de Salud Concepción,750,1787,2537,0.7
+2024,6,Servicio de Salud Coquimbo,1478,2696,4174,0.65
+2024,6,Servicio de Salud Del Libertador B.O'Higgins,1895,2774,4669,0.59
+2024,6,Servicio de Salud Del Maule,2702,3734,6436,0.58
+2024,6,Servicio de Salud Del Reloncaví,824,1468,2292,0.64
+2024,6,Servicio de Salud Los Rios,768,1377,2145,0.64
+2024,6,Servicio de Salud Magallanes,362,418,780,0.54
+2024,6,Servicio de Salud Metropolitano Central,1319,2727,4046,0.67
+2024,6,Servicio de Salud Metropolitano Norte,1779,3474,5253,0.66
+2024,6,Servicio de Salud Metropolitano Occidente,1979,4050,6029,0.67
+2024,6,Servicio de Salud Metropolitano Oriente,1073,1992,3065,0.65
+2024,6,Servicio de Salud Metropolitano Sur,2066,4317,6383,0.68
+2024,6,Servicio de Salud Metropolitano Sur Oriente,2176,4234,6410,0.66
+2024,6,Servicio de Salud Osorno,386,776,1162,0.67
+2024,6,Servicio de Salud Talcahuano,747,1021,1768,0.58
+2024,6,Servicio de Salud Tarapacá,607,1650,2257,0.73
+2024,6,Servicio de Salud Valparaíso San Antonio,897,1994,2891,0.69
+2024,6,Servicio de Salud Viña del Mar Quillota,1478,3184,4662,0.68
+2024,6,Servicio de Salud Ñuble,1061,1931,2992,0.65
+2024,7,Servicio de Salud Aconcagua,421,690,1111,0.62
+2024,7,Servicio de Salud Antofagasta,529,1776,2305,0.77
+2024,7,Servicio de Salud Araucanía Norte,305,844,1149,0.73
+2024,7,Servicio de Salud Araucanía Sur,1304,2215,3519,0.63
+2024,7,Servicio de Salud Arauco,176,439,615,0.71
+2024,7,Servicio de Salud Arica y Parinacota,419,1561,1980,0.79
+2024,7,Servicio de Salud Atacama,225,759,984,0.77
+2024,7,Servicio de Salud Aysén,108,213,321,0.66
+2024,7,Servicio de Salud Biobío,493,1386,1879,0.74
+2024,7,Servicio de Salud Chiloé,187,483,670,0.72
+2024,7,Servicio de Salud Concepción,508,1386,1894,0.73
+2024,7,Servicio de Salud Coquimbo,861,2129,2990,0.71
+2024,7,Servicio de Salud Del Libertador B.O'Higgins,948,2044,2992,0.68
+2024,7,Servicio de Salud Del Maule,1932,3462,5394,0.64
+2024,7,Servicio de Salud Del Reloncaví,562,1398,1960,0.71
+2024,7,Servicio de Salud Los Rios,545,1244,1789,0.7
+2024,7,Servicio de Salud Magallanes,226,284,510,0.56
+2024,7,Servicio de Salud Metropolitano Central,809,2147,2956,0.73
+2024,7,Servicio de Salud Metropolitano Norte,848,2366,3214,0.74
+2024,7,Servicio de Salud Metropolitano Occidente,1162,3471,4633,0.75
+2024,7,Servicio de Salud Metropolitano Oriente,640,1730,2370,0.73
+2024,7,Servicio de Salud Metropolitano Sur,1272,3652,4924,0.74
+2024,7,Servicio de Salud Metropolitano Sur Oriente,1460,3296,4756,0.69
+2024,7,Servicio de Salud Osorno,244,559,803,0.7
+2024,7,Servicio de Salud Talcahuano,434,731,1165,0.63
+2024,7,Servicio de Salud Tarapacá,313,1079,1392,0.78
+2024,7,Servicio de Salud Valparaíso San Antonio,468,1666,2134,0.78
+2024,7,Servicio de Salud Viña del Mar Quillota,875,2800,3675,0.76
+2024,7,Servicio de Salud Ñuble,737,1431,2168,0.66
+2024,8,Servicio de Salud Aconcagua,439,798,1237,0.65
+2024,8,Servicio de Salud Antofagasta,468,1839,2307,0.8
+2024,8,Servicio de Salud Araucanía Norte,267,813,1080,0.75
+2024,8,Servicio de Salud Araucanía Sur,1291,2374,3665,0.65
+2024,8,Servicio de Salud Arauco,133,498,631,0.79
+2024,8,Servicio de Salud Arica y Parinacota,322,1572,1894,0.83
+2024,8,Servicio de Salud Atacama,173,831,1004,0.83
+2024,8,Servicio de Salud Aysén,98,273,371,0.74
+2024,8,Servicio de Salud Biobío,503,1360,1863,0.73
+2024,8,Servicio de Salud Chiloé,164,518,682,0.76
+2024,8,Servicio de Salud Concepción,412,1554,1966,0.79
+2024,8,Servicio de Salud Coquimbo,739,2280,3019,0.76
+2024,8,Servicio de Salud Del Libertador B.O'Higgins,866,2289,3155,0.73
+2024,8,Servicio de Salud Del Maule,1688,3544,5232,0.68
+2024,8,Servicio de Salud Del Reloncaví,507,1370,1877,0.73
+2024,8,Servicio de Salud Los Rios,526,1256,1782,0.7
+2024,8,Servicio de Salud Magallanes,196,299,495,0.6
+2024,8,Servicio de Salud Metropolitano Central,780,2223,3003,0.74
+2024,8,Servicio de Salud Metropolitano Norte,765,2569,3334,0.77
+2024,8,Servicio de Salud Metropolitano Occidente,1022,3389,4411,0.77
+2024,8,Servicio de Salud Metropolitano Oriente,618,1863,2481,0.75
+2024,8,Servicio de Salud Metropolitano Sur,1150,3823,4973,0.77
+2024,8,Servicio de Salud Metropolitano Sur Oriente,1343,3595,4938,0.73
+2024,8,Servicio de Salud Osorno,309,627,936,0.67
+2024,8,Servicio de Salud Talcahuano,418,778,1196,0.65
+2024,8,Servicio de Salud Tarapacá,266,1156,1422,0.81
+2024,8,Servicio de Salud Valparaíso San Antonio,339,1853,2192,0.85
+2024,8,Servicio de Salud Viña del Mar Quillota,830,3027,3857,0.78
+2024,8,Servicio de Salud Ñuble,625,1545,2170,0.71
+2024,9,Servicio de Salud Aconcagua,441,855,1296,0.66
+2024,9,Servicio de Salud Antofagasta,548,1836,2384,0.77
+2024,9,Servicio de Salud Araucanía Norte,292,708,1000,0.71
+2024,9,Servicio de Salud Araucanía Sur,1130,2087,3217,0.65
+2024,9,Servicio de Salud Arauco,162,495,657,0.75
+2024,9,Servicio de Salud Arica y Parinacota,333,1522,1855,0.82
+2024,9,Servicio de Salud Atacama,166,748,914,0.82
+2024,9,Servicio de Salud Aysén,95,243,338,0.72
+2024,9,Servicio de Salud Biobío,489,1278,1767,0.72
+2024,9,Servicio de Salud Chiloé,166,407,573,0.71
+2024,9,Servicio de Salud Concepción,437,1432,1869,0.77
+2024,9,Servicio de Salud Coquimbo,716,2263,2979,0.76
+2024,9,Servicio de Salud Del Libertador B.O'Higgins,809,2116,2925,0.72
+2024,9,Servicio de Salud Del Maule,1579,3261,4840,0.67
+2024,9,Servicio de Salud Del Reloncaví,409,1287,1696,0.76
+2024,9,Servicio de Salud Los Rios,531,1296,1827,0.71
+2024,9,Servicio de Salud Magallanes,193,311,504,0.62
+2024,9,Servicio de Salud Metropolitano Central,691,2041,2732,0.75
+2024,9,Servicio de Salud Metropolitano Norte,616,2175,2791,0.78
+2024,9,Servicio de Salud Metropolitano Occidente,1027,3405,4432,0.77
+2024,9,Servicio de Salud Metropolitano Oriente,606,1815,2421,0.75
+2024,9,Servicio de Salud Metropolitano Sur,1085,3552,4637,0.77
+2024,9,Servicio de Salud Metropolitano Sur Oriente,1126,3147,4273,0.74
+2024,9,Servicio de Salud Osorno,279,597,876,0.68
+2024,9,Servicio de Salud Talcahuano,503,689,1192,0.58
+2024,9,Servicio de Salud Tarapacá,281,1053,1334,0.79
+2024,9,Servicio de Salud Valparaíso San Antonio,337,1850,2187,0.85
+2024,9,Servicio de Salud Viña del Mar Quillota,864,3306,4170,0.79
+2024,9,Servicio de Salud Ñuble,690,1364,2054,0.66
+2025,0,Servicio de Salud Aconcagua,445,37,482,0.08
+2025,0,Servicio de Salud Antofagasta,737,152,889,0.17
+2025,0,Servicio de Salud Araucanía Norte,463,78,541,0.14
+2025,0,Servicio de Salud Araucanía Sur,1004,113,1117,0.1
+2025,0,Servicio de Salud Arauco,216,49,265,0.18
+2025,0,Servicio de Salud Arica y Parinacota,261,137,398,0.34
+2025,0,Servicio de Salud Atacama,416,85,501,0.17
+2025,0,Servicio de Salud Aysén,78,14,92,0.15
+2025,0,Servicio de Salud Biobío,673,50,723,0.07
+2025,0,Servicio de Salud Chiloé,229,34,263,0.13
+2025,0,Servicio de Salud Concepción,561,145,706,0.21
+2025,0,Servicio de Salud Coquimbo,954,260,1214,0.21
+2025,0,Servicio de Salud Del Libertador B.O'Higgins,1008,120,1128,0.11
+2025,0,Servicio de Salud Del Maule,1458,220,1678,0.13
+2025,0,Servicio de Salud Del Reloncaví,564,61,625,0.1
+2025,0,Servicio de Salud Los Rios,431,55,486,0.11
+2025,0,Servicio de Salud Magallanes,169,12,181,0.07
+2025,0,Servicio de Salud Metropolitano Central,1005,292,1297,0.23
+2025,0,Servicio de Salud Metropolitano Norte,1073,201,1274,0.16
+2025,0,Servicio de Salud Metropolitano Occidente,1248,251,1499,0.17
+2025,0,Servicio de Salud Metropolitano Oriente,493,109,602,0.18
+2025,0,Servicio de Salud Metropolitano Sur,1165,205,1370,0.15
+2025,0,Servicio de Salud Metropolitano Sur Oriente,1412,186,1598,0.12
+2025,0,Servicio de Salud Osorno,295,47,342,0.14
+2025,0,Servicio de Salud Talcahuano,395,27,422,0.06
+2025,0,Servicio de Salud Tarapacá,473,169,642,0.26
+2025,0,Servicio de Salud Valparaíso San Antonio,587,123,710,0.17
+2025,0,Servicio de Salud Viña del Mar Quillota,1119,268,1387,0.19
+2025,0,Servicio de Salud Ñuble,548,87,635,0.14
+2025,1,Servicio de Salud Aconcagua,357,143,500,0.29
+2025,1,Servicio de Salud Antofagasta,786,357,1143,0.31
+2025,1,Servicio de Salud Araucanía Norte,230,116,346,0.34
+2025,1,Servicio de Salud Araucanía Sur,897,360,1257,0.29
+2025,1,Servicio de Salud Arauco,204,116,320,0.36
+2025,1,Servicio de Salud Arica y Parinacota,234,217,451,0.48
+2025,1,Servicio de Salud Atacama,307,210,517,0.41
+2025,1,Servicio de Salud Aysén,93,33,126,0.26
+2025,1,Servicio de Salud Biobío,674,192,866,0.22
+2025,1,Servicio de Salud Chiloé,259,99,358,0.28
+2025,1,Servicio de Salud Concepción,449,248,697,0.36
+2025,1,Servicio de Salud Coquimbo,905,430,1335,0.32
+2025,1,Servicio de Salud Del Libertador B.O'Higgins,917,410,1327,0.31
+2025,1,Servicio de Salud Del Maule,1317,469,1786,0.26
+2025,1,Servicio de Salud Del Reloncaví,544,197,741,0.27
+2025,1,Servicio de Salud Los Rios,366,151,517,0.29
+2025,1,Servicio de Salud Magallanes,178,23,201,0.11
+2025,1,Servicio de Salud Metropolitano Central,800,539,1339,0.4
+2025,1,Servicio de Salud Metropolitano Norte,975,541,1516,0.36
+2025,1,Servicio de Salud Metropolitano Occidente,887,441,1328,0.33
+2025,1,Servicio de Salud Metropolitano Oriente,458,356,814,0.44
+2025,1,Servicio de Salud Metropolitano Sur,1127,564,1691,0.33
+2025,1,Servicio de Salud Metropolitano Sur Oriente,1063,630,1693,0.37
+2025,1,Servicio de Salud Osorno,276,87,363,0.24
+2025,1,Servicio de Salud Talcahuano,377,102,479,0.21
+2025,1,Servicio de Salud Tarapacá,316,289,605,0.48
+2025,1,Servicio de Salud Valparaíso San Antonio,466,344,810,0.42
+2025,1,Servicio de Salud Viña del Mar Quillota,830,605,1435,0.42
+2025,1,Servicio de Salud Ñuble,695,248,943,0.26
+2025,2,Servicio de Salud Aconcagua,338,207,545,0.38
+2025,2,Servicio de Salud Antofagasta,507,444,951,0.47
+2025,2,Servicio de Salud Araucanía Norte,150,171,321,0.53
+2025,2,Servicio de Salud Araucanía Sur,747,499,1246,0.4
+2025,2,Servicio de Salud Arauco,192,132,324,0.41
+2025,2,Servicio de Salud Arica y Parinacota,140,245,385,0.64
+2025,2,Servicio de Salud Atacama,212,235,447,0.53
+2025,2,Servicio de Salud Aysén,58,38,96,0.4
+2025,2,Servicio de Salud Biobío,509,260,769,0.34
+2025,2,Servicio de Salud Chiloé,198,113,311,0.36
+2025,2,Servicio de Salud Concepción,412,328,740,0.44
+2025,2,Servicio de Salud Coquimbo,625,530,1155,0.46
+2025,2,Servicio de Salud Del Libertador B.O'Higgins,807,497,1304,0.38
+2025,2,Servicio de Salud Del Maule,1224,705,1929,0.37
+2025,2,Servicio de Salud Del Reloncaví,478,271,749,0.36
+2025,2,Servicio de Salud Los Rios,307,203,510,0.4
+2025,2,Servicio de Salud Magallanes,114,50,164,0.3
+2025,2,Servicio de Salud Metropolitano Central,626,557,1183,0.47
+2025,2,Servicio de Salud Metropolitano Norte,858,676,1534,0.44
+2025,2,Servicio de Salud Metropolitano Occidente,769,527,1296,0.41
+2025,2,Servicio de Salud Metropolitano Oriente,505,477,982,0.49
+2025,2,Servicio de Salud Metropolitano Sur,944,780,1724,0.45
+2025,2,Servicio de Salud Metropolitano Sur Oriente,811,740,1551,0.48
+2025,2,Servicio de Salud Osorno,218,103,321,0.32
+2025,2,Servicio de Salud Talcahuano,352,139,491,0.28
+2025,2,Servicio de Salud Tarapacá,208,306,514,0.6
+2025,2,Servicio de Salud Valparaíso San Antonio,328,422,750,0.56
+2025,2,Servicio de Salud Viña del Mar Quillota,546,681,1227,0.56
+2025,2,Servicio de Salud Ñuble,558,274,832,0.33
+2025,3,Servicio de Salud Aconcagua,233,196,429,0.46
+2025,3,Servicio de Salud Antofagasta,354,522,876,0.6
+2025,3,Servicio de Salud Araucanía Norte,131,181,312,0.58
+2025,3,Servicio de Salud Araucanía Sur,585,599,1184,0.51
+2025,3,Servicio de Salud Arauco,142,142,284,0.5
+2025,3,Servicio de Salud Arica y Parinacota,103,232,335,0.69
+2025,3,Servicio de Salud Atacama,139,219,358,0.61
+2025,3,Servicio de Salud Aysén,53,46,99,0.46
+2025,3,Servicio de Salud Biobío,350,298,648,0.46
+2025,3,Servicio de Salud Chiloé,148,129,277,0.47
+2025,3,Servicio de Salud Concepción,329,353,682,0.52
+2025,3,Servicio de Salud Coquimbo,485,538,1023,0.53
+2025,3,Servicio de Salud Del Libertador B.O'Higgins,606,501,1107,0.45
+2025,3,Servicio de Salud Del Maule,898,740,1638,0.45
+2025,3,Servicio de Salud Del Reloncaví,315,292,607,0.48
+2025,3,Servicio de Salud Los Rios,171,177,348,0.51
+2025,3,Servicio de Salud Magallanes,119,69,188,0.37
+2025,3,Servicio de Salud Metropolitano Central,499,590,1089,0.54
+2025,3,Servicio de Salud Metropolitano Norte,605,723,1328,0.54
+2025,3,Servicio de Salud Metropolitano Occidente,599,710,1309,0.54
+2025,3,Servicio de Salud Metropolitano Oriente,281,367,648,0.57
+2025,3,Servicio de Salud Metropolitano Sur,746,833,1579,0.53
+2025,3,Servicio de Salud Metropolitano Sur Oriente,740,860,1600,0.54
+2025,3,Servicio de Salud Osorno,161,163,324,0.5
+2025,3,Servicio de Salud Talcahuano,242,172,414,0.42
+2025,3,Servicio de Salud Tarapacá,159,290,449,0.65
+2025,3,Servicio de Salud Valparaíso San Antonio,292,346,638,0.54
+2025,3,Servicio de Salud Viña del Mar Quillota,571,663,1234,0.54
+2025,3,Servicio de Salud Ñuble,419,342,761,0.45
+2025,4,Servicio de Salud Aconcagua,200,248,448,0.55
+2025,4,Servicio de Salud Antofagasta,313,544,857,0.63
+2025,4,Servicio de Salud Araucanía Norte,125,174,299,0.58
+2025,4,Servicio de Salud Araucanía Sur,436,643,1079,0.6
+2025,4,Servicio de Salud Arauco,85,146,231,0.63
+2025,4,Servicio de Salud Arica y Parinacota,106,327,433,0.76
+2025,4,Servicio de Salud Atacama,124,211,335,0.63
+2025,4,Servicio de Salud Aysén,27,46,73,0.63
+2025,4,Servicio de Salud Biobío,251,395,646,0.61
+2025,4,Servicio de Salud Chiloé,118,170,288,0.59
+2025,4,Servicio de Salud Concepción,245,390,635,0.61
+2025,4,Servicio de Salud Coquimbo,333,516,849,0.61
+2025,4,Servicio de Salud Del Libertador B.O'Higgins,495,550,1045,0.53
+2025,4,Servicio de Salud Del Maule,809,798,1607,0.5
+2025,4,Servicio de Salud Del Reloncaví,252,275,527,0.52
+2025,4,Servicio de Salud Los Rios,190,266,456,0.58
+2025,4,Servicio de Salud Magallanes,103,65,168,0.39
+2025,4,Servicio de Salud Metropolitano Central,416,596,1012,0.59
+2025,4,Servicio de Salud Metropolitano Norte,495,694,1189,0.58
+2025,4,Servicio de Salud Metropolitano Occidente,505,730,1235,0.59
+2025,4,Servicio de Salud Metropolitano Oriente,239,396,635,0.62
+2025,4,Servicio de Salud Metropolitano Sur,580,933,1513,0.62
+2025,4,Servicio de Salud Metropolitano Sur Oriente,536,837,1373,0.61
+2025,4,Servicio de Salud Osorno,143,168,311,0.54
+2025,4,Servicio de Salud Talcahuano,232,188,420,0.45
+2025,4,Servicio de Salud Tarapacá,134,327,461,0.71
+2025,4,Servicio de Salud Valparaíso San Antonio,213,371,584,0.64
+2025,4,Servicio de Salud Viña del Mar Quillota,491,711,1202,0.59
+2025,4,Servicio de Salud Ñuble,309,395,704,0.56
+2025,5,Servicio de Salud Aconcagua,214,298,512,0.58
+2025,5,Servicio de Salud Antofagasta,286,624,910,0.69
+2025,5,Servicio de Salud Araucanía Norte,127,191,318,0.6
+2025,5,Servicio de Salud Araucanía Sur,496,718,1214,0.59
+2025,5,Servicio de Salud Arauco,71,124,195,0.64
+2025,5,Servicio de Salud Arica y Parinacota,132,233,365,0.64
+2025,5,Servicio de Salud Atacama,100,206,306,0.67
+2025,5,Servicio de Salud Aysén,33,47,80,0.59
+2025,5,Servicio de Salud Biobío,235,375,610,0.61
+2025,5,Servicio de Salud Chiloé,102,186,288,0.65
+2025,5,Servicio de Salud Concepción,259,485,744,0.65
+2025,5,Servicio de Salud Coquimbo,399,617,1016,0.61
+2025,5,Servicio de Salud Del Libertador B.O'Higgins,490,584,1074,0.54
+2025,5,Servicio de Salud Del Maule,762,913,1675,0.55
+2025,5,Servicio de Salud Del Reloncaví,254,343,597,0.57
+2025,5,Servicio de Salud Los Rios,194,229,423,0.54
+2025,5,Servicio de Salud Magallanes,80,81,161,0.5
+2025,5,Servicio de Salud Metropolitano Central,379,690,1069,0.65
+2025,5,Servicio de Salud Metropolitano Norte,539,844,1383,0.61
+2025,5,Servicio de Salud Metropolitano Occidente,525,871,1396,0.62
+2025,5,Servicio de Salud Metropolitano Oriente,242,449,691,0.65
+2025,5,Servicio de Salud Metropolitano Sur,590,1055,1645,0.64
+2025,5,Servicio de Salud Metropolitano Sur Oriente,496,909,1405,0.65
+2025,5,Servicio de Salud Osorno,164,168,332,0.51
+2025,5,Servicio de Salud Talcahuano,230,263,493,0.53
+2025,5,Servicio de Salud Tarapacá,142,341,483,0.71
+2025,5,Servicio de Salud Valparaíso San Antonio,251,467,718,0.65
+2025,5,Servicio de Salud Viña del Mar Quillota,429,823,1252,0.66
+2025,5,Servicio de Salud Ñuble,314,449,763,0.59
+2025,6,Servicio de Salud Aconcagua,214,313,527,0.59
+2025,6,Servicio de Salud Antofagasta,282,696,978,0.71
+2025,6,Servicio de Salud Araucanía Norte,119,278,397,0.7
+2025,6,Servicio de Salud Araucanía Sur,563,912,1475,0.62
+2025,6,Servicio de Salud Arauco,100,226,326,0.69
+2025,6,Servicio de Salud Arica y Parinacota,85,228,313,0.73
+2025,6,Servicio de Salud Atacama,122,287,409,0.7
+2025,6,Servicio de Salud Aysén,53,62,115,0.54
+2025,6,Servicio de Salud Biobío,319,552,871,0.63
+2025,6,Servicio de Salud Chiloé,115,185,300,0.62
+2025,6,Servicio de Salud Concepción,344,629,973,0.65
+2025,6,Servicio de Salud Coquimbo,416,760,1176,0.65
+2025,6,Servicio de Salud Del Libertador B.O'Higgins,502,729,1231,0.59
+2025,6,Servicio de Salud Del Maule,827,1084,1911,0.57
+2025,6,Servicio de Salud Del Reloncaví,223,391,614,0.64
+2025,6,Servicio de Salud Los Rios,229,261,490,0.53
+2025,6,Servicio de Salud Magallanes,147,125,272,0.46
+2025,6,Servicio de Salud Metropolitano Central,434,878,1312,0.67
+2025,6,Servicio de Salud Metropolitano Norte,635,1155,1790,0.65
+2025,6,Servicio de Salud Metropolitano Occidente,562,1094,1656,0.66
+2025,6,Servicio de Salud Metropolitano Oriente,360,694,1054,0.66
+2025,6,Servicio de Salud Metropolitano Sur,634,1321,1955,0.68
+2025,6,Servicio de Salud Metropolitano Sur Oriente,650,1235,1885,0.66
+2025,6,Servicio de Salud Osorno,167,264,431,0.61
+2025,6,Servicio de Salud Talcahuano,176,254,430,0.59
+2025,6,Servicio de Salud Tarapacá,156,437,593,0.74
+2025,6,Servicio de Salud Valparaíso San Antonio,261,628,889,0.71
+2025,6,Servicio de Salud Viña del Mar Quillota,466,1026,1492,0.69
+2025,6,Servicio de Salud Ñuble,338,615,953,0.65
+2025,7,Servicio de Salud Aconcagua,127,337,464,0.73
+2025,7,Servicio de Salud Antofagasta,191,672,863,0.78
+2025,7,Servicio de Salud Araucanía Norte,89,224,313,0.72
+2025,7,Servicio de Salud Araucanía Sur,367,799,1166,0.69
+2025,7,Servicio de Salud Arauco,44,161,205,0.79
+2025,7,Servicio de Salud Arica y Parinacota,46,210,256,0.82
+2025,7,Servicio de Salud Atacama,51,238,289,0.82
+2025,7,Servicio de Salud Aysén,29,38,67,0.57
+2025,7,Servicio de Salud Biobío,211,455,666,0.68
+2025,7,Servicio de Salud Chiloé,70,143,213,0.67
+2025,7,Servicio de Salud Concepción,246,472,718,0.66
+2025,7,Servicio de Salud Coquimbo,246,659,905,0.73
+2025,7,Servicio de Salud Del Libertador B.O'Higgins,300,655,955,0.69
+2025,7,Servicio de Salud Del Maule,575,1047,1622,0.65
+2025,7,Servicio de Salud Del Reloncaví,181,391,572,0.68
+2025,7,Servicio de Salud Los Rios,161,294,455,0.65
+2025,7,Servicio de Salud Magallanes,64,95,159,0.6
+2025,7,Servicio de Salud Metropolitano Central,316,831,1147,0.72
+2025,7,Servicio de Salud Metropolitano Norte,296,851,1147,0.74
+2025,7,Servicio de Salud Metropolitano Occidente,347,991,1338,0.74
+2025,7,Servicio de Salud Metropolitano Oriente,193,616,809,0.76
+2025,7,Servicio de Salud Metropolitano Sur,358,1156,1514,0.76
+2025,7,Servicio de Salud Metropolitano Sur Oriente,383,886,1269,0.7
+2025,7,Servicio de Salud Osorno,110,204,314,0.65
+2025,7,Servicio de Salud Talcahuano,164,267,431,0.62
+2025,7,Servicio de Salud Tarapacá,95,400,495,0.81
+2025,7,Servicio de Salud Valparaíso San Antonio,138,483,621,0.78
+2025,7,Servicio de Salud Viña del Mar Quillota,293,946,1239,0.76
+2025,7,Servicio de Salud Ñuble,228,530,758,0.7
+2025,8,Servicio de Salud Aconcagua,140,370,510,0.73
+2025,8,Servicio de Salud Antofagasta,176,743,919,0.81
+2025,8,Servicio de Salud Araucanía Norte,84,254,338,0.75
+2025,8,Servicio de Salud Araucanía Sur,351,803,1154,0.7
+2025,8,Servicio de Salud Arauco,38,152,190,0.8
+2025,8,Servicio de Salud Arica y Parinacota,42,175,217,0.81
+2025,8,Servicio de Salud Atacama,42,296,338,0.88
+2025,8,Servicio de Salud Aysén,30,53,83,0.64
+2025,8,Servicio de Salud Biobío,167,462,629,0.73
+2025,8,Servicio de Salud Chiloé,51,156,207,0.75
+2025,8,Servicio de Salud Concepción,234,533,767,0.69
+2025,8,Servicio de Salud Coquimbo,236,689,925,0.74
+2025,8,Servicio de Salud Del Libertador B.O'Higgins,241,659,900,0.73
+2025,8,Servicio de Salud Del Maule,516,939,1455,0.65
+2025,8,Servicio de Salud Del Reloncaví,201,469,670,0.7
+2025,8,Servicio de Salud Los Rios,162,293,455,0.64
+2025,8,Servicio de Salud Magallanes,70,102,172,0.59
+2025,8,Servicio de Salud Metropolitano Central,257,814,1071,0.76
+2025,8,Servicio de Salud Metropolitano Norte,263,921,1184,0.78
+2025,8,Servicio de Salud Metropolitano Occidente,314,1060,1374,0.77
+2025,8,Servicio de Salud Metropolitano Oriente,150,670,820,0.82
+2025,8,Servicio de Salud Metropolitano Sur,332,1228,1560,0.79
+2025,8,Servicio de Salud Metropolitano Sur Oriente,355,1039,1394,0.75
+2025,8,Servicio de Salud Osorno,100,223,323,0.69
+2025,8,Servicio de Salud Talcahuano,146,277,423,0.65
+2025,8,Servicio de Salud Tarapacá,86,344,430,0.8
+2025,8,Servicio de Salud Valparaíso San Antonio,126,544,670,0.81
+2025,8,Servicio de Salud Viña del Mar Quillota,291,1002,1293,0.77
+2025,8,Servicio de Salud Ñuble,230,491,721,0.68
+2025,9,Servicio de Salud Aconcagua,171,325,496,0.66
+2025,9,Servicio de Salud Antofagasta,156,708,864,0.82
+2025,9,Servicio de Salud Araucanía Norte,110,198,308,0.64
+2025,9,Servicio de Salud Araucanía Sur,381,716,1097,0.65
+2025,9,Servicio de Salud Arauco,53,183,236,0.78
+2025,9,Servicio de Salud Arica y Parinacota,74,200,274,0.73
+2025,9,Servicio de Salud Atacama,36,226,262,0.86
+2025,9,Servicio de Salud Aysén,23,40,63,0.63
+2025,9,Servicio de Salud Biobío,191,400,591,0.68
+2025,9,Servicio de Salud Chiloé,53,146,199,0.73
+2025,9,Servicio de Salud Concepción,240,489,729,0.67
+2025,9,Servicio de Salud Coquimbo,250,637,887,0.72
+2025,9,Servicio de Salud Del Libertador B.O'Higgins,248,643,891,0.72
+2025,9,Servicio de Salud Del Maule,502,943,1445,0.65
+2025,9,Servicio de Salud Del Reloncaví,173,403,576,0.7
+2025,9,Servicio de Salud Los Rios,159,272,431,0.63
+2025,9,Servicio de Salud Magallanes,86,127,213,0.6
+2025,9,Servicio de Salud Metropolitano Central,211,730,941,0.78
+2025,9,Servicio de Salud Metropolitano Norte,211,632,843,0.75
+2025,9,Servicio de Salud Metropolitano Occidente,328,900,1228,0.73
+2025,9,Servicio de Salud Metropolitano Oriente,172,642,814,0.79
+2025,9,Servicio de Salud Metropolitano Sur,305,1176,1481,0.79
+2025,9,Servicio de Salud Metropolitano Sur Oriente,341,948,1289,0.74
+2025,9,Servicio de Salud Osorno,119,217,336,0.65
+2025,9,Servicio de Salud Talcahuano,161,234,395,0.59
+2025,9,Servicio de Salud Tarapacá,78,332,410,0.81
+2025,9,Servicio de Salud Valparaíso San Antonio,122,611,733,0.83
+2025,9,Servicio de Salud Viña del Mar Quillota,266,894,1160,0.77
+2025,9,Servicio de Salud Ñuble,240,537,777,0.69
